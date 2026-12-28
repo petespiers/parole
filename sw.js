@@ -1,4 +1,4 @@
-const CACHE = 'parole-v37';
+const CACHE = 'parole-v38';
 
 const SHELL = [
   './',
@@ -32,7 +32,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Data file: network first, so editing phrases.json takes effect immediately.
+  // Data file: network first, so editing words.json takes effect immediately.
   if (url.pathname.endsWith('.json')) {
     event.respondWith(networkFirst(req));
     return;

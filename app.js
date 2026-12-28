@@ -4,7 +4,7 @@
 (() => {
   'use strict';
 
-  const DATA_URL = 'phrases.json';
+  const DATA_URL = 'words.json';
 
   // inline SVG star used for favourite toggles — identical on every device,
   // unlike the ★/☆ text glyphs which depend on the system font
@@ -15,7 +15,7 @@
     fav:   'parole.favourites',
     theme: 'parole.theme',
     pos:   'parole.position',
-    cat:   'parole.category',
+    kind:  'parole.kind',
     reveal: 'parole.revealMode',
     data:  'parole.lastGoodData',
     custom:'parole.customPhrases',
@@ -25,13 +25,13 @@
     all: [],
     view: [],
     pos: 0,
-    revealed: false, // global mode: true = English shown on every phrase
+    revealed: false, // global mode: true = English shown on every word
     favourites: new Set(),
-    category: 'All',
+    kind: 'All',
     favOnly: false,
     query: '',
     listView: false,
-    custom: [],   // phrases added by the user via the ＋ button
+    custom: [],   // words added by the user via the ＋ button
   };
 
   /* ---------- tiny DOM helpers ---------- */
@@ -40,7 +40,8 @@
     count: $('count'), chips: $('chips'), search: $('search'), searchbar: $('searchbar'),
     card: $('card'), list: $('list'), empty: $('empty'),
     stage: $('stage'), controls: document.querySelector('.controls'),   // ← new
-    chipCategory: $('chipCategory'), italian: $('italian'), english: $('english'),
+    chipKind: $('chipKind'), italian: $('italian'), english: $('english'),
+    wordMeta: $('wordMeta'),
     notes: $('notes'), reveal: $('reveal'),
     btnReveal: $('btnReveal'), btnPrev: $('btnPrev'), btnNext: $('btnNext'),
     btnFav: $('btnFav'), btnFavFilter: $('btnFavFilter'), btnShuffle: $('btnShuffle'),
@@ -66,15 +67,15 @@
   const save = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
 
   /* ---------- data loading ---------- */
-  async function loadPhrases() {
+  async function loadWords() {
     // 1. network (authoritative — this is the file you edit)
     try {
       const res = await fetch(`${DATA_URL}?v=${Date.now()}`, { cache: 'no-store' });
       if (res.ok) {
         const json = await res.json();
-        const phrases = normalise(json);
-        if (phrases.length) {
-          state.all = phrases;
+        const words = normalise(json);
+        if (words.length) {
+          state.all = words;
           save(LS.data, json);          // offline safety copy
           return;
         }
@@ -93,15 +94,26 @@
     }
   }
 
+  // part-of-speech labels shown on the chips and the card
+  const POS_LABEL = {
+    noun: 'Noun', verb: 'Verb', adjective: 'Adjective', adverb: 'Adverb',
+    pronoun: 'Pronoun', preposition: 'Preposition', conjunction: 'Conjunction',
+    interjection: 'Interjection', article: 'Article', number: 'Number', other: 'Other',
+  };
+  const kindOf = (p) => POS_LABEL[String(p.pos || '').toLowerCase()] || 'Other';
+
   function normalise(json) {
-    const raw = Array.isArray(json) ? json : (json.phrases || []);
+    const raw = Array.isArray(json) ? json : (json.words || json.phrases || []);
     return raw
       .filter(p => p && (p.italian || p.english))
       .map((p, i) => ({
-        id:       String(p.id ?? `p${i}-${slug(p.italian || p.english)}`),
-        category: String(p.category || 'Uncategorised'),
+        id:       String(p.id ?? `w${i}-${slug(p.italian || p.english)}`),
+        kind:     kindOf(p),
         italian:  String(p.italian ?? ''),
         english:  String(p.english ?? ''),
+        article:  String(p.article ?? ''),
+        gender:   String(p.gender ?? ''),
+        plural:   String(p.plural ?? ''),
         notes:    String(p.notes ?? ''),
         tags:     Array.isArray(p.tags) ? p.tags.map(String) : [],
         conjugations: (p.conjugations && typeof p.conjugations === 'object') ? p.conjugations : null,
@@ -119,26 +131,25 @@
   };
 
   /* ---------- filtering ---------- */
-  function categories() {
-    const set = new Set(state.all.map(p => p.category));
-    set.add('My Words');   // always present, even while empty
-    const cats = ['All', ...[...set].sort((a, b) => a.localeCompare(b))];
-    // pin the My Words category just after Verbs rather than in alphabetical position
-    const verbs = cats.indexOf('Verbs');
-    if (verbs !== -1) {
-      cats.splice(cats.indexOf('My Words'), 1);
-      cats.splice(verbs + 1, 0, 'My Words');
-    }
-    return cats;
+  // the chip row filters by part of speech; "My Words" is always present
+  function kinds() {
+    const set = new Set(state.all.map(p => p.kind));
+    set.delete('All');
+    set.add('My Words');
+    const list = [...set].sort((a, b) => a.localeCompare(b));
+    // keep the user's own words at the end of the row
+    list.splice(list.indexOf('My Words'), 1);
+    list.push('My Words');
+    return ['All', ...list];
   }
 
   function rebuildView() {
     const q = state.query.trim().toLowerCase();
     state.view = state.all.filter(p => {
       if (state.favOnly && !state.favourites.has(p.id)) return false;
-      if (state.category !== 'All' && p.category !== state.category) return false;
+      if (state.kind !== 'All' && p.kind !== state.kind) return false;
       if (q) {
-        const hay = `${p.italian} ${p.english} ${p.notes} ${p.tags.join(' ')} ${conjugationText(p)}`.toLowerCase();
+        const hay = `${p.italian} ${p.english} ${p.plural} ${p.notes} ${p.tags.join(' ')} ${conjugationText(p)}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -176,15 +187,15 @@
 
   function renderChips() {
     el.chips.textContent = '';
-    categories().forEach(cat => {
+    kinds().forEach(kind => {
       const b = document.createElement('button');
       b.className = 'chip';
-      b.textContent = cat;
-      b.setAttribute('aria-pressed', String(cat === state.category));
+      b.textContent = kind;
+      b.setAttribute('aria-pressed', String(kind === state.kind));
       b.addEventListener('click', () => {
-        state.category = cat;
+        state.kind = kind;
         state.pos = 0;
-        save(LS.cat, cat);
+        save(LS.kind, kind);
         rebuildView();
         // the chips are rebuilt by render(), so centre the newly selected one
         centerChip();
@@ -193,7 +204,7 @@
     });
   }
 
-  // centre the selected category chip in the scrollable row; does nothing
+  // centre the selected chip in the scrollable row; does nothing
   // when all chips fit on screen. Pass smooth=false to jump instantly.
   function centerChip(smooth = true) {
     const c = el.chips;
@@ -207,20 +218,35 @@
     c.scrollTo({ left: Math.max(0, Math.min(max, target)), behavior: smooth ? 'smooth' : 'auto' });
   }
 
+  // one-line grammar summary for the card: gender, article and plural form
+  function metaLine(p) {
+    const bits = [];
+    if (p.gender) bits.push(p.gender === 'm' ? 'masculine' : 'feminine');
+    if (p.article) bits.push(p.article);
+    if (p.plural) bits.push(`plural ${p.plural}`);
+    return bits.join(' · ');
+  }
+
   function renderCard() {
     const p = state.view[state.pos];
     if (!p) return;
 
-    el.chipCategory.textContent = p.category;
+    el.chipKind.textContent = p.kind;
     el.italian.textContent = p.italian;
     el.english.textContent = p.english;
+
+    // article / gender / plural, e.g. "masculine · il · plural i libri"
+    const meta = metaLine(p);
+    el.wordMeta.textContent = meta;
+    el.wordMeta.hidden = !meta;
+
     el.notes.textContent = p.notes;
     el.notes.hidden = !p.notes;
 
     el.reveal.hidden = !state.revealed;
     el.btnReveal.textContent = state.revealed ? 'Hide translation' : 'Show translation';
 
-    // only user-added phrases can be edited or deleted from the card
+    // only user-added words can be edited or deleted from the card
     el.btnEditCustom.hidden = !p.custom;
     el.btnDeleteCustom.hidden = !p.custom;
 
@@ -236,8 +262,8 @@
 
   /* ---------- conjugations ---------- */
   // id of the verb whose conjugation table is currently expanded.
-  // Whenever the card changes to a different phrase (arrows, swipe, shuffle,
-  // category switch, search, list-view tap...), the table is shut down and
+  // Whenever the card changes to a different word (arrows, swipe, shuffle,
+  // chip switch, search, list-view tap...), the table is shut down and
   // the button reset — including when the user navigates back to the same verb.
   let tensesFor = null;
   let lastCardId = null;
@@ -404,7 +430,7 @@
     save(LS.fav, [...state.favourites]);
   }
 
-  // remove a user-added phrase from the My Words category
+  // remove a user-added word from the My Words group
   function deleteCustomPhrase(p) {
     if (!p || !p.custom) return;
     state.custom = state.custom.filter(c => c.id !== p.id);
@@ -506,15 +532,15 @@
     el.btnSearch.setAttribute('aria-pressed', String(!el.searchbar.hidden));
     if (!el.searchbar.hidden) {
       // remember where we were so closing the search restores it
-      searchPrev = { category: state.category, listView: state.listView };
-      // searching always spans the full phrase book, not just one category
-      state.category = 'All';
-      save(LS.cat, 'All');
+      searchPrev = { kind: state.kind, listView: state.listView };
+      // searching always spans the whole dictionary, not just one part of speech
+      state.kind = 'All';
+      save(LS.kind, 'All');
       // show the filtered word list as you type
       state.listView = true;
       state.pos = 0;
       rebuildView();
-      // jump the category row back to the All chip
+      // jump the chip row back to the All chip
       centerChip(false);
       el.stage.scrollTop = 0;
       el.search.focus();
@@ -522,15 +548,15 @@
       el.search.value = '';
       state.query = '';
       state.pos = 0;
-      // restore the category and view mode from before the search
+      // restore the part of speech and view mode from before the search
       if (searchPrev) {
-        state.category = searchPrev.category;
+        state.kind = searchPrev.kind;
         state.listView = searchPrev.listView;
-        save(LS.cat, state.category);
+        save(LS.kind, state.kind);
         searchPrev = null;
       }
       rebuildView();
-      // jump the category row back to the restored category
+      // jump the chip row back to the restored selection
       centerChip(false);
     }
   });
@@ -545,7 +571,7 @@
     }, 140);
   });
 
-  // mouse wheel / vertical trackpad scroll moves the category chips sideways
+  // mouse wheel / vertical trackpad scroll moves the chips sideways
   el.chips.addEventListener('wheel', (e) => {
     if (e.deltaX === 0 && e.deltaY !== 0) {
       e.preventDefault();
@@ -564,8 +590,8 @@
   el.btnAbout.addEventListener('click', openAbout);
   el.btnAboutClose.addEventListener('click', closeAbout);
 
-  /* ---------- add-custom-phrase modal ---------- */
-  // id of the custom phrase currently being edited (null = adding a new one)
+  /* ---------- add-custom-word modal ---------- */
+  // id of the custom word currently being edited (null = adding a new one)
   let editingId = null;
 
   function openAdd() {
@@ -596,7 +622,7 @@
   }
 
   // The Italian / English fields are textareas (Chrome never autofills
-  // textareas, so no autofill icons appear). Block Enter so phrases
+  // textareas, so no autofill icons appear). Block Enter so words
   // stay on a single line.
   [el.addItalian, el.addEnglish].forEach((ta) => {
     ta.addEventListener('keydown', (e) => { if (e.key === 'Enter') e.preventDefault(); });
@@ -619,7 +645,7 @@
     ta.classList.add('flash-error');
   }
 
-  // open the modal pre-filled with an existing custom phrase for editing
+  // open the modal pre-filled with an existing custom word for editing
   function openEdit(p) {
     if (!p || !p.custom) return;
     editingId = p.id;
@@ -653,37 +679,37 @@
         save(LS.custom, state.custom);
         editingId = null;
         rebuildView();
-        // keep the edited phrase on screen
+        // keep the edited word on screen
         const idx = state.view.indexOf(p);
         if (idx >= 0) { state.pos = idx; render(); }
         clearAddForm();
         closeAdd();
         return;
       }
-      editingId = null;   // phrase vanished (e.g. deleted elsewhere) — fall through to add
+      editingId = null;   // word vanished (e.g. deleted elsewhere) — fall through to add
     }
 
-    const category = 'My Words';   // user-added phrases always live in their own category
+    const kind = 'My Words';   // user-added words always live in their own group
     const phrase = {
       id: `custom_${Date.now()}`,
-      category,
+      kind,
       italian,
       english: el.addEnglish.value.replace(/[\r\n]+/g, ' ').trim(),
       notes: el.addNotes.value.trim(),
       tags: [],
       conjugations: null,
-      custom: true,   // marks user-added phrases so they can be exported later
+      custom: true,   // marks user-added words so they can be exported later
     };
     state.custom.push(phrase);
     save(LS.custom, state.custom);
     state.all.push(phrase);
-    // switch to the My Words category so the new phrase is on screen
-    state.category = category;
+    // switch to the My Words group so the new word is on screen
+    state.kind = kind;
     state.pos = 0;
-    save(LS.cat, category);
+    save(LS.kind, kind);
     rebuildView();
-    // display the newly added phrase itself (it sits at the end of the
-    // Custom view); if a search or favourites filter hides it, keep the
+    // display the newly added word itself (it sits at the end of the
+    // My Words view); if a search or favourites filter hides it, keep the
     // clamped position from rebuildView
     const idx = state.view.indexOf(phrase);
     if (idx >= 0) { state.pos = idx; render(); }
@@ -725,7 +751,7 @@
     switch (e.key) {
       case ' ': case 'Enter': e.preventDefault(); toggleReveal(); break;
       // preventDefault stops the browser also scrolling the focused container
-      // (e.g. the category chips) when navigating phrases with the arrow keys
+      // (e.g. the chips) when navigating words with the arrow keys
       case 'ArrowRight': case 'PageDown': e.preventDefault(); go(1); break;
       case 'ArrowLeft':  case 'PageUp':   e.preventDefault(); go(-1); break;
       case 'f': toggleFavourite(); break;
@@ -745,25 +771,24 @@
 
     state.favourites = new Set(load(LS.fav, []));
     state.revealed   = load(LS.reveal, false) === true;
-    // migrate phrases saved under the old 'Custom' category name
+    // user-added words always live in their own group
     state.custom = normalise(load(LS.custom, [])).map(p => ({
       ...p,
-      category: p.category === 'Custom' ? 'My Words' : p.category,
+      kind: 'My Words',
       custom: true,
     }));
-    state.category = load(LS.cat, 'All');
-    if (state.category === 'Custom') { state.category = 'My Words'; save(LS.cat, state.category); }
+    state.kind = load(LS.kind, 'All');
 
-    await loadPhrases();
+    await loadWords();
 
-    // user-added phrases ride along with the master data set
+    // user-added words ride along with the master data set
     state.all.push(...state.custom);
 
-    // if the saved category no longer exists in the data (e.g. categories were
+    // if the saved filter no longer exists in the data (e.g. parts of speech were
     // renamed or merged), fall back to 'All' instead of showing an empty view
-    if (state.category !== 'All' && !state.all.some(p => p.category === state.category)) {
-      state.category = 'All';
-      save(LS.cat, 'All');
+    if (state.kind !== 'All' && !state.all.some(p => p.kind === state.kind)) {
+      state.kind = 'All';
+      save(LS.kind, 'All');
     }
 
     // restore last position only if it still exists in the current data
