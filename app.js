@@ -131,16 +131,15 @@
   };
 
   /* ---------- filtering ---------- */
-  // the chip row filters by part of speech; "My Words" is always present
+  // The chip row is deliberately fixed: "All", "Verbs" (when the data
+  // contains verbs) and "My Words" (user-added words). Other parts of
+  // speech no longer get a chip — they are shown in the notes field on
+  // the card instead, and can still be found via search.
   function kinds() {
-    const set = new Set(state.all.map(p => p.kind));
-    set.delete('All');
-    set.add('My Words');
-    const list = [...set].sort((a, b) => a.localeCompare(b));
-    // keep the user's own words at the end of the row
-    list.splice(list.indexOf('My Words'), 1);
-    list.push('My Words');
-    return ['All', ...list];
+    const chips = [{ label: 'All', kind: 'All' }];
+    if (state.all.some(p => p.kind === 'Verb')) chips.push({ label: 'Verbs', kind: 'Verb' });
+    if (state.all.some(p => p.kind === 'My Words')) chips.push({ label: 'My Words', kind: 'My Words' });
+    return chips;
   }
 
   function rebuildView() {
@@ -149,7 +148,7 @@
       if (state.favOnly && !state.favourites.has(p.id)) return false;
       if (state.kind !== 'All' && p.kind !== state.kind) return false;
       if (q) {
-        const hay = `${p.italian} ${p.english} ${p.plural} ${p.notes} ${p.tags.join(' ')} ${conjugationText(p)}`.toLowerCase();
+        const hay = `${p.italian} ${p.english} ${p.plural} ${p.notes} ${p.kind} ${p.tags.join(' ')} ${conjugationText(p)}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -187,10 +186,10 @@
 
   function renderChips() {
     el.chips.textContent = '';
-    kinds().forEach(kind => {
+    kinds().forEach(({ label, kind }) => {
       const b = document.createElement('button');
       b.className = 'chip';
-      b.textContent = kind;
+      b.textContent = label;
       b.setAttribute('aria-pressed', String(kind === state.kind));
       b.addEventListener('click', () => {
         state.kind = kind;
@@ -240,8 +239,14 @@
     el.wordMeta.textContent = meta;
     el.wordMeta.hidden = !meta;
 
-    el.notes.textContent = p.notes;
-    el.notes.hidden = !p.notes;
+    // parts of speech no longer have chips (apart from Verbs), so the
+    // word's kind is stated in the notes field instead, e.g.
+    // "Adjective · Informal". User-added words keep their own kind label
+    // ("My Words") out of the notes.
+    const posNote = p.kind === 'My Words' ? '' : p.kind;
+    const noteText = posNote && p.notes ? `${posNote} · ${p.notes}` : (posNote || p.notes);
+    el.notes.textContent = noteText;
+    el.notes.hidden = !noteText;
 
     el.reveal.hidden = !state.revealed;
     el.btnReveal.textContent = state.revealed ? 'Hide translation' : 'Show translation';
