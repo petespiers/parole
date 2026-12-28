@@ -1,0 +1,483 @@
+/* ---------- theme ---------- */
+:root {
+  --bg:        #0e1116;
+  --surface:   #171b22;
+  --surface-2: #212836;
+  --text:      #e9ecf1;
+  --muted:     #93a0b4;
+  --accent:    #16c47f;
+  --accent-ink:#04120b;
+  --star:      #ffc857;
+  --radius:    20px;
+  --tap:       48px;
+
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+}
+
+[data-theme="light"] {
+  --bg:        #f4f5f7;
+  --surface:   #ffffff;
+  --surface-2: #eceff3;
+  --text:      #14181f;
+  --muted:     #5d6878;
+  --accent:    #0a8f5a;
+  --accent-ink:#ffffff;
+}
+
+/* ---------- reset / shell ---------- */
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+}
+
+body {
+  position: fixed;
+  inset: 0;
+}
+
+.app {
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  padding: var(--safe-t) var(--safe-r) var(--safe-b) var(--safe-l);
+}
+
+/* ---------- top bar ---------- */
+.topbar {
+  padding: 10px 14px 6px;
+  display: grid;
+  gap: 8px;
+}
+
+.row { display: flex; align-items: center; gap: 6px; }
+.spacer { flex: 1; }
+
+.brand {
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: .02em;
+  margin: 0;
+}
+
+.counter {
+  text-align: center;
+  font-size: .8rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  padding: 0 14px;
+}
+
+.icon-btn {
+  min-width: var(--tap);
+  min-height: var(--tap);
+  border: 0;
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color .35s ease, background-color .35s ease;
+}
+.icon-btn:active { background: var(--surface-2); }
+/* inline SVG icons: identical on every device, inherit currentColor so the
+   pressed / flash-accent / star states below keep working unchanged */
+.icon-btn svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* inline SVG icons in text/action buttons (speak, delete, nav arrows):
+   sized in em so they scale with each button's font size */
+.ghost svg, .conj-speak svg, .li-del svg, .nav svg {
+  width: 1.15em;
+  height: 1.15em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.2em;
+}
+
+/* shuffle icon flashes green briefly as feedback: instant on, fades out on removal.
+   transition:none while the class is present makes the change-in instant; when the
+   class is removed the base transition above fades it back out. */
+.icon-btn.flash-accent {
+  background: var(--accent);
+  color: var(--accent-ink);
+  transition: none;
+}
+
+/* pressed buttons light up with the accent fill: ☰ list view, 🔍 search, ★ favourites filter */
+#btnView[aria-pressed="true"],
+#btnSearch[aria-pressed="true"],
+#btnFavFilter[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* the individual phrase star glows gold when active */
+.icon-btn.star[aria-pressed="true"] { color: var(--star); }
+.icon-btn.star[aria-pressed="true"] svg { fill: currentColor; }
+
+.searchbar input {
+  width: 100%;
+  min-height: var(--tap);
+  padding: 0 14px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1rem;
+  /* green outline stays while the search bar is open (it's hidden entirely when
+     search is off), so the active search state is always visible — not just on focus */
+  outline: 2px solid var(--accent);
+}
+
+.chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+
+.chip {
+  flex: 0 0 auto;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: .85rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+
+/* ---------- stage ---------- */
+.stage {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 6px 14px 14px;
+}
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 22px 20px;
+  min-height: 46vh;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: fade .18s ease-out;
+}
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } }
+
+.card-head { display: flex; align-items: center; gap: 8px; }
+.chip-static { background: var(--surface-2); cursor: default; }
+.star { margin-left: auto; font-size: 1.5rem; }
+
+.italian {
+  margin: auto 0 0;
+  font-size: clamp(1.7rem, 7.5vw, 2.6rem);
+  line-height: 1.22;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  text-wrap: balance;
+}
+
+.reveal { animation: fade .2s ease-out; }
+.reveal[hidden] { display: none; }
+
+.rule {
+  height: 1px;
+  background: var(--surface-2);
+  margin: 18px 0;
+}
+
+.english {
+  margin: 0;
+  font-size: clamp(1.15rem, 4.6vw, 1.5rem);
+  line-height: 1.35;
+  color: var(--accent);
+  font-weight: 550;
+}
+
+.notes {
+  margin: 12px 0 0;
+  font-size: .95rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ---------- conjugations ---------- */
+.conjugations { display: grid; gap: 12px; animation: fade .2s ease-out; }
+.conjugations[hidden] { display: none; }
+
+.conj-tense { border-top: 1px solid var(--surface-2); padding-top: 10px; }
+.conj-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.conj-name { font-weight: 600; font-size: .95rem; }
+.conj-en { color: var(--muted); font-size: .85rem; }
+.conj-speak {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: .85rem;
+  padding: 2px 4px;
+  cursor: pointer;
+}
+
+.conj-grid {
+  display: grid;
+  grid-template-columns: auto 1fr auto 1fr;
+  gap: 3px 14px;
+  align-items: baseline;
+}
+.conj-person { color: var(--muted); font-size: .85rem; }
+.conj-form { font-weight: 550; }
+
+@media (max-width: 420px) {
+  .conj-grid { grid-template-columns: auto 1fr; }
+}
+
+.speak-row { display: flex; gap: 8px; margin-top: auto; }
+
+.ghost {
+  min-height: 42px;
+  padding: 0 14px;
+  border: 1px solid var(--surface-2);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--muted);
+  font-size: .9rem;
+  cursor: pointer;
+}
+.ghost.danger { color: #e5484d; border-color: rgba(229, 72, 77, .35); }
+.ghost.danger:active { background: rgba(229, 72, 77, .12); }
+
+/* ---------- list view ---------- */
+.list { display: grid; gap: 8px; }
+
+.list-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.list-item .li-it { font-weight: 600; font-size: 1.05rem; }
+.list-item .li-en { color: var(--muted); font-size: .92rem; margin-top: 3px; }
+.list-item .li-star {
+  font-size: 1.3rem;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 6px 8px;
+  margin: -6px -8px;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.list-item .li-star.on { color: var(--star); }
+.list-item .li-star svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.list-item .li-star.on svg { fill: currentColor; }
+.list-item .li-star:focus-visible { outline: 2px solid var(--star); outline-offset: 2px; }
+.list-item .li-star:active { transform: scale(1.15); }
+.list-item .li-actions { display: flex; align-items: center; gap: 6px; }
+.list-item .li-del {
+  font-size: 1.05rem;
+  color: #e5484d;
+  cursor: pointer;
+  padding: 6px 8px;
+  margin: -6px -8px;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.list-item .li-del:focus-visible { outline: 2px solid #e5484d; outline-offset: 2px; }
+.list-item .li-del:active { transform: scale(1.15); }
+
+.empty { text-align: center; color: var(--muted); padding: 40px 0; }
+
+/* ---------- about overlay ---------- */
+/* both overlays open pinned near the top: the "Parole" title stays fully
+   visible above them while the button row is covered */
+.about-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  /* opaque: blanks out the app behind so only the modal is visible */
+  background: var(--bg);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: calc(var(--safe-t) + 40px) 18px 18px;
+}
+.about {
+  background: var(--surface);
+  color: var(--text);
+  border-radius: var(--radius);
+  width: min(560px, 100%);
+  max-height: min(82dvh, 720px);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, .45);
+}
+.about-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 14px 4px 18px;
+}
+.about-head h2 { margin: 0; font-size: 1.1rem; }
+.about-body { padding: 4px 18px 18px; overflow-y: auto; }
+.about-body h3 { margin: 18px 0 6px; font-size: .95rem; color: var(--accent); }
+.about-body p { margin: 6px 0; font-size: .9rem; line-height: 1.55; }
+.about-body ul { margin: 6px 0; padding-left: 20px; font-size: .9rem; line-height: 1.55; }
+.about-body li { margin: 4px 0; }
+/* small inline icons in the About feature list: sized to the text (1em),
+   same stroke style as the app's button icons */
+.about-features li svg {
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.15em;
+  margin-right: 5px;
+  color: var(--muted);
+}
+.about-features li { list-style: none; margin-left: -20px; }
+.about-keys { list-style: none; padding-left: 0; }
+.about-feedback { color: var(--muted); font-style: italic; }
+.about-copy { margin-top: 20px; color: var(--muted); font-size: .8rem; }
+kbd {
+  font-family: inherit;
+  font-size: .8em;
+  background: var(--surface-2);
+  border-radius: 6px;
+  padding: 1px 6px;
+}
+
+/* ---------- add-phrase modal ---------- */
+.add-body { display: grid; gap: 12px; }
+.add-field { display: grid; gap: 5px; }
+.add-field > label { font-size: .8rem; color: var(--muted); }
+.add-field input[type="text"],
+.add-field textarea {
+  width: 100%;
+  min-height: var(--tap);
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+}
+/* All three fields are textareas (Chrome never autofills textareas, so no
+   autofill icons appear). They auto-grow as text is typed (see app.js);
+   line-height centres the first line vertically in the --tap-tall field. */
+.add-field textarea { resize: none; min-height: var(--tap); line-height: calc(var(--tap) - 20px); }
+.add-field input:focus,
+.add-field textarea:focus { outline: 2px solid var(--accent); }
+/* red flash cue when Save is pressed with an empty Italian field:
+   holds red for the first 60% of the second, then eases back */
+.add-field textarea.flash-error { animation: flash-error 1s ease-in-out; }
+@keyframes flash-error {
+  0%, 60% { background: rgba(229, 72, 77, .45); }
+  100% { background: var(--surface-2); }
+}
+.add-actions { display: flex; gap: 8px; align-items: center; margin-top: 2px; }
+
+/* ---------- bottom controls ---------- */
+.controls {
+  display: grid;
+  grid-template-columns: 64px 1fr 64px;
+  gap: 10px;
+  padding: 10px 14px calc(14px + var(--safe-b));
+}
+
+.nav {
+  min-height: 60px;
+  border: 0;
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.nav:active { background: var(--surface-2); }
+
+/* matches the .nav arrow buttons; only the label text indicates state */
+.reveal-btn {
+  min-height: 60px;
+  border: 0;
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: .01em;
+  cursor: pointer;
+}
+.reveal-btn:active { background: var(--surface-2); }
+
+/* ---------- toast ---------- */
+/* sits over the topbar button row: 6 buttons (--tap wide) + 5 gaps of 6px */
+.toast {
+  position: fixed;
+  top: calc(var(--safe-t) + 10px);
+  left: calc(var(--safe-l) + 14px);
+  box-sizing: border-box;
+  width: calc(6 * var(--tap) + 30px);
+  max-width: calc(100vw - 28px);
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: #ce2b37;
+  color: #fff;
+  font-size: .9rem;
+  text-align: center;
+  z-index: 10;
+  pointer-events: none;   /* click-through: the buttons underneath stay usable */
+}
+
+/* ---------- landscape / tablets ---------- */
+@media (min-width: 700px) and (orientation: landscape) {
+  .italian { font-size: 2.4rem; }
+  .card { min-height: 55vh; }
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e1116" />
+  <title>Parole</title>
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <h1 class="brand">Parole</h1>
+      <div class="row">
+        <button class="icon-btn" id="btnView"    aria-label="Toggle list view"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+        <button class="icon-btn" id="btnSearch"  aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></button>
+        <button class="icon-btn" id="btnShuffle" aria-label="Shuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg></button>
+        <button class="icon-btn" id="btnFavFilter" aria-label="Favourites only" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2.5 14.9 8.6 21.5 9.5 16.7 14.1 17.9 20.7 12 17.5 6.1 20.7 7.3 14.1 2.5 9.5 9.1 8.6"/></svg></button>
+        <button class="icon-btn" id="btnAdd"     aria-label="Add word"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+        <button class="icon-btn" id="btnAbout"   aria-label="About Parole"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><line x1="12" y1="11" x2="12" y2="16.5"/><line x1="12" y1="7.4" x2="12" y2="7.6"/></svg></button>
+      </div>
+
+      <div class="searchbar" id="searchbar" hidden>
+        <input id="search" type="search" placeholder="Search Italian or English…"
+               autocomplete="off" enterkeyhint="search" />
+      </div>
+
+      <div class="chips" id="chips"></div>
+    </header>
+
+    <main class="stage" id="stage">
+
+      <!-- CARD VIEW -->
+      <article class="card" id="card">
+        <div class="card-head">
+          <span class="chip chip-static" id="chipCategory"></span>
+          <button class="icon-btn star" id="btnFav" aria-pressed="false" aria-label="Favourite"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2.5 14.9 8.6 21.5 9.5 16.7 14.1 17.9 20.7 12 17.5 6.1 20.7 7.3 14.1 2.5 9.5 9.1 8.6"/></svg></button>
+        </div>
+
+        <p class="italian" id="italian" lang="it"></p>
+
+        <div class="reveal" id="reveal" hidden>
+          <div class="rule"></div>
+          <p class="english" id="english" lang="en"></p>
+          <p class="notes" id="notes" hidden></p>
+        </div>
+
+        <div class="conjugations" id="conjugations" hidden></div>
+
+        <div class="speak-row">
+          <button class="ghost" id="btnSpeakIt"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg> Italian</button>
+          <button class="ghost" id="btnTenses" hidden>Show tenses</button>
+          <button class="ghost" id="btnEditCustom" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4Z"/></svg> Edit</button>
+          <button class="ghost danger" id="btnDeleteCustom" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg> Delete</button>
+        </div>
+      </article>
+
+      <!-- LIST VIEW -->
+      <div class="list" id="list" hidden></div>
+
+      <p class="empty" id="empty" hidden>Nothing matches those filters.</p>
+    </main>
+
+    <div class="counter" id="count">–</div>
+
+    <footer class="controls">
+      <button class="nav" id="btnPrev" aria-label="Previous word"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+      <button class="reveal-btn" id="btnReveal">Show translation</button>
+      <button class="nav" id="btnNext" aria-label="Next word"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+    </footer>
+
+  </div>
+
+  <div class="about-backdrop" id="aboutBackdrop" hidden>
+    <section class="about" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+      <header class="about-head">
+        <h2 id="aboutTitle">About Parole</h2>
+        <button class="icon-btn" id="btnAboutClose" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
+      </header>
+      <div class="about-body">
+
+        <h3>What is Parole?</h3>
+        <p>A personal Italian dictionary with English translations. There are over 1,600 words in 16 categories, from everyday vocabulary to verb conjugations. It works offline, needs no account, and everything stays on your device.</p>
+        
+        <p class="about-feedback">This is a testing version and feedback is welcome. Let me know if you'd like some words added.</p>
+        <p class="about-copy">© 2026 petespiers</p>
+
+        <h3>Using the app</h3>
+        <ul class="about-features">
+           <li><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg><strong>List view</strong> / this button shows all matching words in a scrollable list.</li>
+           <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg><strong>Search</strong> / the magnifying-glass button lets you search in Italian or English. It also searches the notes section and lists relevant results.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg><strong>Shuffle</strong> / the shuffle button randomises the order of the selected category for practicing.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2.5 14.9 8.6 21.5 9.5 16.7 14.1 17.9 20.7 12 17.5 6.1 20.7 7.3 14.1 2.5 9.5 9.1 8.6"/></svg><strong>Favourites</strong> / tap the star to select a word as favourite. the star button in the top bar shows just your selected favourites.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg><strong>Add words</strong> / the plus button allows you to add your own words. They are saved on this device in the My Words category, where they can also be edited or deleted from the card.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg><strong>Categories</strong> / select a single category of words by tapping the chips at the top.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><strong>Verbs</strong> / the Verb category has a “Show tenses” button to view full conjugation tables.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><strong>Translation</strong> / use the button at the bottom or just tap the card to Show or Hide the English translation.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 8 22 12 18 16"/><polyline points="6 8 2 12 6 16"/><line x1="2" y1="12" x2="22" y2="12"/></svg><strong>Navigation</strong> / move through the list of words using the arrow buttons at the bottom or by swiping left or right.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg><strong>Pronunciation</strong> / the speaker button says the word out loud using your device's built-in voice. On iPhone, the silent switch (left side, above the volume keys) must be in the <strong>ring</strong> position for sound to come from the speaker — iOS mutes speech synthesis in silent mode.</li>
+        </ul>
+
+        <h3>Keyboard shortcuts on desktop or laptop</h3>
+        <ul class="about-keys">
+          <li>Use the mouse wheel to scroll the category chips</li>
+          <li><kbd>Space</kbd>/<kbd>Enter</kbd> to show or hide the translation</li>
+          <li><kbd>←</kbd>/<kbd>→</kbd> for previous and next word</li>
+          <li><kbd>F</kbd> to favourite the current word</li>
+          <li><kbd>S</kbd> to shuffle the selected category list</li>
+          <li><kbd>Esc</kbd> to clear the search</li>
+          
+        </ul>
+
+      </div>
+    </section>
+  </div>
+
+  <div class="about-backdrop" id="addBackdrop" hidden>
+    <section class="about" role="dialog" aria-modal="true" aria-labelledby="addTitle">
+      <header class="about-head">
+        <h2 id="addTitle">Add a Custom Word</h2>
+        <button class="icon-btn" id="btnAddClose" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
+      </header>
+      <div class="about-body add-body">
+
+        <div class="add-field">
+          <label for="addItalian">Italian</label>
+          <textarea id="addItalian" rows="1" lang="it" placeholder="Type the Italian word…" autocomplete="off"></textarea>
+        </div>
+
+        <div class="add-field">
+          <label for="addEnglish">English</label>
+          <textarea id="addEnglish" rows="1" lang="en" placeholder="Type the English translation…" autocomplete="off"></textarea>
+        </div>
+
+        <div class="add-field">
+          <label for="addNotes">Notes</label>
+          <textarea id="addNotes" rows="1" placeholder="Optional notes"></textarea>
+        </div>
+
+        <div class="add-actions">
+          <span class="spacer"></span>
+          <button class="ghost" id="btnAddDiscard">Discard</button>
+          <button class="ghost" id="btnAddSave">Save word</button>
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
