@@ -2,6 +2,194 @@
   "title": "Parole",
   "words": [
     {
+      "id": "a",
+      "italian": "a",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "ah",
+      "notes": "Sounds like 'ah' in 'father'. Always pronounced."
+    },
+    {
+      "id": "abbassare",
+      "italian": "abbassare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to lower",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "abbasso",
+            "tu": "abbassi",
+            "lui": "abbassa",
+            "noi": "abbassiamo",
+            "voi": "abbassate",
+            "loro": "abbassano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho abbassato",
+            "tu": "hai abbassato",
+            "lui": "ha abbassato",
+            "noi": "abbiamo abbassato",
+            "voi": "avete abbassato",
+            "loro": "hanno abbassato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "abbassavo",
+            "tu": "abbassavi",
+            "lui": "abbassava",
+            "noi": "abbassavamo",
+            "voi": "abbassavate",
+            "loro": "abbassavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "abbasserò",
+            "tu": "abbasserai",
+            "lui": "abbasserà",
+            "noi": "abbasseremo",
+            "voi": "abbasserete",
+            "loro": "abbasseranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "abbasserei",
+            "tu": "abbasseresti",
+            "lui": "abbasserebbe",
+            "noi": "abbasseremmo",
+            "voi": "abbassereste",
+            "loro": "abbasserebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto abbassando",
+            "tu": "stai abbassando",
+            "lui": "sta abbassando",
+            "noi": "stiamo abbassando",
+            "voi": "state abbassando",
+            "loro": "stanno abbassando"
+          }
+        }
+      }
+    },
+    {
+      "id": "abbastanza",
+      "italian": "abbastanza",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "enough / fairly",
+      "notes": ""
+    },
+    {
+      "id": "abbracciare",
+      "italian": "abbracciare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to hug / embrace",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "abbraccio",
+            "tu": "abbraccii",
+            "lui": "abbraccia",
+            "noi": "abbracciiamo",
+            "voi": "abbracciate",
+            "loro": "abbracciano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho abbracciato",
+            "tu": "hai abbracciato",
+            "lui": "ha abbracciato",
+            "noi": "abbiamo abbracciato",
+            "voi": "avete abbracciato",
+            "loro": "hanno abbracciato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "abbracciavo",
+            "tu": "abbracciavi",
+            "lui": "abbracciava",
+            "noi": "abbracciavamo",
+            "voi": "abbracciavate",
+            "loro": "abbracciavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "abbraccierò",
+            "tu": "abbraccierai",
+            "lui": "abbraccierà",
+            "noi": "abbraccieremo",
+            "voi": "abbraccierete",
+            "loro": "abbraccieranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "abbraccierei",
+            "tu": "abbraccieresti",
+            "lui": "abbraccierebbe",
+            "noi": "abbraccieremmo",
+            "voi": "abbracciereste",
+            "loro": "abbraccierebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto abbracciando",
+            "tu": "stai abbracciando",
+            "lui": "sta abbracciando",
+            "noi": "stiamo abbracciando",
+            "voi": "state abbracciando",
+            "loro": "stanno abbracciando"
+          }
+        }
+      }
+    },
+    {
       "id": "abbuffarsi",
       "italian": "abbuffarsi",
       "pos": "verb",
@@ -64,7 +252,7 @@
           "en": "Conditional",
           "forms": {
             "io": "mi abbufferei",
-            "tu": "ti abbufferei",
+            "tu": "ti abbufferesti",
             "lui": "si abbufferebbe",
             "noi": "ci abbufferemmo",
             "voi": "vi abbuffereste",
@@ -84,6 +272,16 @@
           }
         }
       }
+    },
+    {
+      "id": "abito",
+      "italian": "abito",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "abiti",
+      "english": "dress / outfit",
+      "notes": ""
     },
     {
       "id": "accendere",
@@ -190,6 +388,16 @@
       "notes": ""
     },
     {
+      "id": "acqua",
+      "italian": "acqua",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "acque",
+      "english": "water",
+      "notes": ""
+    },
+    {
       "id": "acquedotto",
       "italian": "acquedotto",
       "pos": "noun",
@@ -237,6 +445,16 @@
       "gender": "m",
       "plural": "aeroporti",
       "english": "airport",
+      "notes": ""
+    },
+    {
+      "id": "affamato",
+      "italian": "affamato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "affamati",
+      "english": "hungry",
       "notes": ""
     },
     {
@@ -364,6 +582,16 @@
       "notes": ""
     },
     {
+      "id": "albergo",
+      "italian": "albergo",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "alberghi",
+      "english": "hotel",
+      "notes": ""
+    },
+    {
       "id": "alloggiare",
       "italian": "alloggiare",
       "pos": "verb",
@@ -458,6 +686,90 @@
       "notes": ""
     },
     {
+      "id": "alzare",
+      "italian": "alzare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to raise / lift",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "alzo",
+            "tu": "alzi",
+            "lui": "alza",
+            "noi": "alziamo",
+            "voi": "alzate",
+            "loro": "alzano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho alzato",
+            "tu": "hai alzato",
+            "lui": "ha alzato",
+            "noi": "abbiamo alzato",
+            "voi": "avete alzato",
+            "loro": "hanno alzato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "alzavo",
+            "tu": "alzavi",
+            "lui": "alzava",
+            "noi": "alzavamo",
+            "voi": "alzavate",
+            "loro": "alzavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "alzerò",
+            "tu": "alzerai",
+            "lui": "alzerà",
+            "noi": "alzeremo",
+            "voi": "alzerete",
+            "loro": "alzeranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "alzerei",
+            "tu": "alzeresti",
+            "lui": "alzerebbe",
+            "noi": "alzeremmo",
+            "voi": "alzereste",
+            "loro": "alzerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto alzando",
+            "tu": "stai alzando",
+            "lui": "sta alzando",
+            "noi": "stiamo alzando",
+            "voi": "state alzando",
+            "loro": "stanno alzando"
+          }
+        }
+      }
+    },
+    {
       "id": "alzarsi",
       "italian": "alzarsi",
       "pos": "verb",
@@ -520,7 +832,7 @@
           "en": "Conditional",
           "forms": {
             "io": "mi alzerei",
-            "tu": "ti alzerei",
+            "tu": "ti alzeresti",
             "lui": "si alzerebbe",
             "noi": "ci alzeremmo",
             "voi": "vi alzereste",
@@ -626,6 +938,16 @@
       }
     },
     {
+      "id": "amica",
+      "italian": "amica",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "amiche",
+      "english": "friend (fem.)",
+      "notes": ""
+    },
+    {
       "id": "amicizia",
       "italian": "amicizia",
       "pos": "noun",
@@ -633,6 +955,16 @@
       "gender": "f",
       "plural": "amicizie",
       "english": "friendship",
+      "notes": ""
+    },
+    {
+      "id": "amico",
+      "italian": "amico",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "amici",
+      "english": "friend (masc.)",
       "notes": ""
     },
     {
@@ -798,6 +1130,90 @@
       "plural": "anni",
       "english": "the year",
       "notes": ""
+    },
+    {
+      "id": "annusare",
+      "italian": "annusare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to smell / sniff",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "annuso",
+            "tu": "annusi",
+            "lui": "annusa",
+            "noi": "annusiamo",
+            "voi": "annusate",
+            "loro": "annusano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho annusato",
+            "tu": "hai annusato",
+            "lui": "ha annusato",
+            "noi": "abbiamo annusato",
+            "voi": "avete annusato",
+            "loro": "hanno annusato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "annusavo",
+            "tu": "annusavi",
+            "lui": "annusava",
+            "noi": "annusavamo",
+            "voi": "annusavate",
+            "loro": "annusavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "annuserò",
+            "tu": "annuserai",
+            "lui": "annuserà",
+            "noi": "annuseremo",
+            "voi": "annuserete",
+            "loro": "annuseranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "annuserei",
+            "tu": "annuseresti",
+            "lui": "annuserebbe",
+            "noi": "annuseremmo",
+            "voi": "annusereste",
+            "loro": "annuserebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto annusando",
+            "tu": "stai annusando",
+            "lui": "sta annusando",
+            "noi": "stiamo annusando",
+            "voi": "state annusando",
+            "loro": "stanno annusando"
+          }
+        }
+      }
     },
     {
       "id": "ansioso",
@@ -1158,6 +1574,16 @@
       "notes": ""
     },
     {
+      "id": "asciugamano",
+      "italian": "asciugamano",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "asciugamani",
+      "english": "towel",
+      "notes": ""
+    },
+    {
       "id": "asciutto",
       "italian": "asciutto",
       "pos": "adjective",
@@ -1346,6 +1772,16 @@
       }
     },
     {
+      "id": "assetato",
+      "italian": "assetato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "assetati",
+      "english": "thirsty",
+      "notes": ""
+    },
+    {
       "id": "attraversare",
       "italian": "attraversare",
       "pos": "verb",
@@ -1438,6 +1874,26 @@
       "plural": "auto",
       "english": "car",
       "notes": "Invariable; short for automobile"
+    },
+    {
+      "id": "autobus",
+      "italian": "autobus",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "autobus",
+      "english": "bus",
+      "notes": "Invariable in plural"
+    },
+    {
+      "id": "autostrada",
+      "italian": "autostrada",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "autostrade",
+      "english": "motorway / highway",
+      "notes": ""
     },
     {
       "id": "autunno",
@@ -1542,6 +1998,100 @@
       "plural": "azzurri",
       "english": "light blue",
       "notes": ""
+    },
+    {
+      "id": "b",
+      "italian": "b",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "bee",
+      "notes": "Sounds like English 'b' (as in 'bar')."
+    },
+    {
+      "id": "baciare",
+      "italian": "baciare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to kiss",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "bacio",
+            "tu": "bacii",
+            "lui": "bacia",
+            "noi": "baciiamo",
+            "voi": "baciate",
+            "loro": "baciano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho baciato",
+            "tu": "hai baciato",
+            "lui": "ha baciato",
+            "noi": "abbiamo baciato",
+            "voi": "avete baciato",
+            "loro": "hanno baciato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "baciavo",
+            "tu": "baciavi",
+            "lui": "baciava",
+            "noi": "baciavamo",
+            "voi": "baciavate",
+            "loro": "baciavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "bacierò",
+            "tu": "bacierai",
+            "lui": "bacierà",
+            "noi": "bacieremo",
+            "voi": "bacierete",
+            "loro": "bacieranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "bacierei",
+            "tu": "bacieresti",
+            "lui": "bacierebbe",
+            "noi": "bacieremmo",
+            "voi": "baciereste",
+            "loro": "bacierebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto baciando",
+            "tu": "stai baciando",
+            "lui": "sta baciando",
+            "noi": "stiamo baciando",
+            "voi": "state baciando",
+            "loro": "stanno baciando"
+          }
+        }
+      }
     },
     {
       "id": "bagnato",
@@ -1668,6 +2218,26 @@
       }
     },
     {
+      "id": "bambina",
+      "italian": "bambina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "bambine",
+      "english": "girl",
+      "notes": ""
+    },
+    {
+      "id": "bambino",
+      "italian": "bambino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "bambini",
+      "english": "boy / child",
+      "notes": ""
+    },
+    {
       "id": "banana",
       "italian": "banana",
       "pos": "noun",
@@ -1676,6 +2246,16 @@
       "plural": "banane",
       "english": "banana",
       "notes": ""
+    },
+    {
+      "id": "bar",
+      "italian": "bar",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "bar",
+      "english": "bar",
+      "notes": "Invariable in plural"
     },
     {
       "id": "basilica",
@@ -1832,6 +2412,16 @@
       "notes": ""
     },
     {
+      "id": "bicicletta",
+      "italian": "bicicletta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "biciclette",
+      "english": "bicycle / bike",
+      "notes": ""
+    },
+    {
       "id": "biglietto",
       "italian": "biglietto",
       "pos": "noun",
@@ -1839,6 +2429,16 @@
       "gender": "m",
       "plural": "biglietti",
       "english": "ticket",
+      "notes": ""
+    },
+    {
+      "id": "birra",
+      "italian": "birra",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "birre",
+      "english": "beer",
       "notes": ""
     },
     {
@@ -2022,6 +2622,16 @@
       "notes": ""
     },
     {
+      "id": "c",
+      "italian": "c",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "chee",
+      "notes": "Before e/i sounds like 'ch' in 'cheese'; before a/o/u sounds like 'k'. 'che/chie' give a 'k' sound before e/i."
+    },
+    {
       "id": "cadere",
       "italian": "cadere",
       "pos": "verb",
@@ -2106,6 +2716,16 @@
       }
     },
     {
+      "id": "caffè",
+      "italian": "caffè",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "caffè",
+      "english": "coffee",
+      "notes": "Invariable in plural"
+    },
+    {
       "id": "calabrone",
       "italian": "calabrone",
       "pos": "noun",
@@ -2134,6 +2754,16 @@
       "plural": "caldi",
       "english": "hot / warm",
       "notes": ""
+    },
+    {
+      "id": "calza",
+      "italian": "calza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "calze",
+      "english": "sock",
+      "notes": "Usually plural: calze"
     },
     {
       "id": "cambiare",
@@ -2218,6 +2848,16 @@
           }
         }
       }
+    },
+    {
+      "id": "camera",
+      "italian": "camera",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "camere",
+      "english": "room",
+      "notes": ""
     },
     {
       "id": "camicia",
@@ -2354,6 +2994,100 @@
       "notes": ""
     },
     {
+      "id": "cancellare",
+      "italian": "cancellare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to delete / cancel",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "cancello",
+            "tu": "cancelli",
+            "lui": "cancella",
+            "noi": "cancelliamo",
+            "voi": "cancellate",
+            "loro": "cancellano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho cancellato",
+            "tu": "hai cancellato",
+            "lui": "ha cancellato",
+            "noi": "abbiamo cancellato",
+            "voi": "avete cancellato",
+            "loro": "hanno cancellato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "cancellavo",
+            "tu": "cancellavi",
+            "lui": "cancellava",
+            "noi": "cancellavamo",
+            "voi": "cancellavate",
+            "loro": "cancellavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "cancellerò",
+            "tu": "cancellerai",
+            "lui": "cancellerà",
+            "noi": "cancelleremo",
+            "voi": "cancellerete",
+            "loro": "cancelleranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "cancellerei",
+            "tu": "cancelleresti",
+            "lui": "cancellerebbe",
+            "noi": "cancelleremmo",
+            "voi": "cancellereste",
+            "loro": "cancellerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto cancellando",
+            "tu": "stai cancellando",
+            "lui": "sta cancellando",
+            "noi": "stiamo cancellando",
+            "voi": "state cancellando",
+            "loro": "stanno cancellando"
+          }
+        }
+      }
+    },
+    {
+      "id": "cane",
+      "italian": "cane",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cani",
+      "english": "dog",
+      "notes": ""
+    },
+    {
       "id": "canguro",
       "italian": "canguro",
       "pos": "noun",
@@ -2426,7 +3160,7 @@
           "en": "Conditional",
           "forms": {
             "io": "canterei",
-            "tu": "canterei",
+            "tu": "canteresti",
             "lui": "canterebbe",
             "noi": "canteremmo",
             "voi": "cantereste",
@@ -2592,6 +3326,26 @@
       "notes": ""
     },
     {
+      "id": "carino",
+      "italian": "carino",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "carini",
+      "english": "cute / pretty",
+      "notes": ""
+    },
+    {
+      "id": "carne",
+      "italian": "carne",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "carni",
+      "english": "meat",
+      "notes": ""
+    },
+    {
       "id": "carota",
       "italian": "carota",
       "pos": "noun",
@@ -2629,6 +3383,16 @@
       "gender": "f",
       "plural": "cassettiere",
       "english": "chest of drawers",
+      "notes": ""
+    },
+    {
+      "id": "cassetto",
+      "italian": "cassetto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cassetti",
+      "english": "drawer",
       "notes": ""
     },
     {
@@ -2950,6 +3714,16 @@
       }
     },
     {
+      "id": "certamente",
+      "italian": "certamente",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "certainly",
+      "notes": ""
+    },
+    {
       "id": "certo",
       "italian": "certo",
       "pos": "adjective",
@@ -2957,6 +3731,16 @@
       "gender": null,
       "plural": "certi",
       "english": "of course",
+      "notes": ""
+    },
+    {
+      "id": "cervello",
+      "italian": "cervello",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cervelli",
+      "english": "brain",
       "notes": ""
     },
     {
@@ -3486,6 +4270,46 @@
       "notes": "500"
     },
     {
+      "id": "cintura",
+      "italian": "cintura",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cinture",
+      "english": "belt",
+      "notes": ""
+    },
+    {
+      "id": "cioccolato",
+      "italian": "cioccolato",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cioccolati",
+      "english": "chocolate",
+      "notes": ""
+    },
+    {
+      "id": "ciotola",
+      "italian": "ciotola",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "ciotole",
+      "english": "bowl",
+      "notes": ""
+    },
+    {
+      "id": "circa",
+      "italian": "circa",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "approximately / around",
+      "notes": ""
+    },
+    {
       "id": "città",
       "italian": "città",
       "pos": "noun",
@@ -3534,6 +4358,90 @@
       "plural": "colazioni",
       "english": "breakfast",
       "notes": ""
+    },
+    {
+      "id": "collegare",
+      "italian": "collegare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to connect",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "collego",
+            "tu": "collegi",
+            "lui": "collega",
+            "noi": "collegiamo",
+            "voi": "collegate",
+            "loro": "collegano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho collegato",
+            "tu": "hai collegato",
+            "lui": "ha collegato",
+            "noi": "abbiamo collegato",
+            "voi": "avete collegato",
+            "loro": "hanno collegato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "collegavo",
+            "tu": "collegavi",
+            "lui": "collegava",
+            "noi": "collegavamo",
+            "voi": "collegavate",
+            "loro": "collegavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "collegerò",
+            "tu": "collegerai",
+            "lui": "collegerà",
+            "noi": "collegeremo",
+            "voi": "collegerete",
+            "loro": "collegeranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "collegerei",
+            "tu": "collegeresti",
+            "lui": "collegerebbe",
+            "noi": "collegeremmo",
+            "voi": "collegereste",
+            "loro": "collegerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto collegando",
+            "tu": "stai collegando",
+            "lui": "sta collegando",
+            "noi": "stiamo collegando",
+            "voi": "state collegando",
+            "loro": "stanno collegando"
+          }
+        }
+      }
     },
     {
       "id": "collo",
@@ -3752,7 +4660,7 @@
           "en": "Conditional",
           "forms": {
             "io": "comparirei",
-            "tu": "comparirei",
+            "tu": "compariresti",
             "lui": "comparirebbe",
             "noi": "compariremmo",
             "voi": "comparireste",
@@ -3886,6 +4794,90 @@
       "plural": null,
       "english": "with",
       "notes": "Preposition"
+    },
+    {
+      "id": "condividere",
+      "italian": "condividere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to share",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "condivido",
+            "tu": "condividi",
+            "lui": "condivide",
+            "noi": "condividiamo",
+            "voi": "condividete",
+            "loro": "condividono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho condiviso",
+            "tu": "hai condiviso",
+            "lui": "ha condiviso",
+            "noi": "abbiamo condiviso",
+            "voi": "avete condiviso",
+            "loro": "hanno condiviso"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "condividevo",
+            "tu": "condividevi",
+            "lui": "condivideva",
+            "noi": "condividevamo",
+            "voi": "condividevate",
+            "loro": "condividevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "condividerò",
+            "tu": "condividerai",
+            "lui": "condividerà",
+            "noi": "condivideremo",
+            "voi": "condividerete",
+            "loro": "condivideranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "condividerei",
+            "tu": "condivideresti",
+            "lui": "condividerebbe",
+            "noi": "condivideremmo",
+            "voi": "condividereste",
+            "loro": "condividerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto condividendo",
+            "tu": "stai condividendo",
+            "lui": "sta condividendo",
+            "noi": "stiamo condividendo",
+            "voi": "state condividendo",
+            "loro": "stanno condividendo"
+          }
+        }
+      }
     },
     {
       "id": "congelatore",
@@ -4180,6 +5172,90 @@
       "notes": ""
     },
     {
+      "id": "copiare",
+      "italian": "copiare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to copy",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "copio",
+            "tu": "copii",
+            "lui": "copia",
+            "noi": "copiiamo",
+            "voi": "copiate",
+            "loro": "copiano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho copiato",
+            "tu": "hai copiato",
+            "lui": "ha copiato",
+            "noi": "abbiamo copiato",
+            "voi": "avete copiato",
+            "loro": "hanno copiato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "copiavo",
+            "tu": "copiavi",
+            "lui": "copiava",
+            "noi": "copiavamo",
+            "voi": "copiavate",
+            "loro": "copiavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "copierò",
+            "tu": "copierai",
+            "lui": "copierà",
+            "noi": "copieremo",
+            "voi": "copierete",
+            "loro": "copieranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "copierei",
+            "tu": "copieresti",
+            "lui": "copierebbe",
+            "noi": "copieremmo",
+            "voi": "copiereste",
+            "loro": "copierebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto copiando",
+            "tu": "stai copiando",
+            "lui": "sta copiando",
+            "noi": "stiamo copiando",
+            "voi": "state copiando",
+            "loro": "stanno copiando"
+          }
+        }
+      }
+    },
+    {
       "id": "cornacchia",
       "italian": "cornacchia",
       "pos": "noun",
@@ -4352,6 +5428,90 @@
       "plural": "costole",
       "english": "ribs",
       "notes": ""
+    },
+    {
+      "id": "costruire",
+      "italian": "costruire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to build",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "costruisco",
+            "tu": "costruisci",
+            "lui": "costruisce",
+            "noi": "costruiamo",
+            "voi": "costruite",
+            "loro": "costruiscono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho costruito",
+            "tu": "hai costruito",
+            "lui": "ha costruito",
+            "noi": "abbiamo costruito",
+            "voi": "avete costruito",
+            "loro": "hanno costruito"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "costruivo",
+            "tu": "costruivi",
+            "lui": "costruiva",
+            "noi": "costruivamo",
+            "voi": "costruivate",
+            "loro": "costruivano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "costruirò",
+            "tu": "costruirai",
+            "lui": "costruirà",
+            "noi": "costruiremo",
+            "voi": "costruirete",
+            "loro": "costruiranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "costruirei",
+            "tu": "costruiresti",
+            "lui": "costruirebbe",
+            "noi": "costruiremmo",
+            "voi": "costruireste",
+            "loro": "costruirebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto costruendo",
+            "tu": "stai costruendo",
+            "lui": "sta costruendo",
+            "noi": "stiamo costruendo",
+            "voi": "state costruendo",
+            "loro": "stanno costruendo"
+          }
+        }
+      }
     },
     {
       "id": "credenza",
@@ -4696,6 +5856,16 @@
       "notes": ""
     },
     {
+      "id": "d",
+      "italian": "d",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "dee",
+      "notes": "Like English 'd', but dental — tongue tip against the upper teeth."
+    },
+    {
       "id": "da",
       "italian": "da",
       "pos": "preposition",
@@ -4878,6 +6048,16 @@
       "plural": "denti",
       "english": "tooth",
       "notes": "Irregular plural: dente → denti"
+    },
+    {
+      "id": "dentifricio",
+      "italian": "dentifricio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "dentifrici",
+      "english": "toothpaste",
+      "notes": ""
     },
     {
       "id": "desiderare",
@@ -5262,6 +6442,90 @@
       "notes": ""
     },
     {
+      "id": "distruggere",
+      "italian": "distruggere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to destroy",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "distruggo",
+            "tu": "distruggi",
+            "lui": "distrugge",
+            "noi": "distruggiamo",
+            "voi": "distruggete",
+            "loro": "distruggono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho distrutto",
+            "tu": "hai distrutto",
+            "lui": "ha distrutto",
+            "noi": "abbiamo distrutto",
+            "voi": "avete distrutto",
+            "loro": "hanno distrutto"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "distruggevo",
+            "tu": "distruggevi",
+            "lui": "distruggeva",
+            "noi": "distruggevamo",
+            "voi": "distruggevate",
+            "loro": "distruggevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "distruggerò",
+            "tu": "distruggerai",
+            "lui": "distruggerà",
+            "noi": "distruggeremo",
+            "voi": "distruggerete",
+            "loro": "distruggeranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "distruggerei",
+            "tu": "distruggeresti",
+            "lui": "distruggerebbe",
+            "noi": "distruggeremmo",
+            "voi": "distruggereste",
+            "loro": "distruggerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto distruggendo",
+            "tu": "stai distruggendo",
+            "lui": "sta distruggendo",
+            "noi": "stiamo distruggendo",
+            "voi": "state distruggendo",
+            "loro": "stanno distruggendo"
+          }
+        }
+      }
+    },
+    {
       "id": "dito",
       "italian": "dito",
       "pos": "noun",
@@ -5376,6 +6640,90 @@
       }
     },
     {
+      "id": "dividere",
+      "italian": "dividere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to divide",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "divido",
+            "tu": "dividi",
+            "lui": "divide",
+            "noi": "dividiamo",
+            "voi": "dividete",
+            "loro": "dividono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho diviso",
+            "tu": "hai diviso",
+            "lui": "ha diviso",
+            "noi": "abbiamo diviso",
+            "voi": "avete diviso",
+            "loro": "hanno diviso"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "dividevo",
+            "tu": "dividevi",
+            "lui": "divideva",
+            "noi": "dividevamo",
+            "voi": "dividevate",
+            "loro": "dividevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "dividerò",
+            "tu": "dividerai",
+            "lui": "dividerà",
+            "noi": "divideremo",
+            "voi": "dividerete",
+            "loro": "divideranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "dividerei",
+            "tu": "divideresti",
+            "lui": "dividerebbe",
+            "noi": "divideremmo",
+            "voi": "dividereste",
+            "loro": "dividerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto dividendo",
+            "tu": "stai dividendo",
+            "lui": "sta dividendo",
+            "noi": "stiamo dividendo",
+            "voi": "state dividendo",
+            "loro": "stanno dividendo"
+          }
+        }
+      }
+    },
+    {
       "id": "doccia",
       "italian": "doccia",
       "pos": "noun",
@@ -5383,6 +6731,16 @@
       "gender": "f",
       "plural": "doccie",
       "english": "shower room",
+      "notes": ""
+    },
+    {
+      "id": "documento",
+      "italian": "documento",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "documenti",
+      "english": "document",
       "notes": ""
     },
     {
@@ -5404,6 +6762,16 @@
       "plural": null,
       "english": "twelve",
       "notes": "12"
+    },
+    {
+      "id": "dolce",
+      "italian": "dolce",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "dolci",
+      "english": "dessert / sweet",
+      "notes": ""
     },
     {
       "id": "domanda",
@@ -5518,6 +6886,26 @@
       "plural": null,
       "english": "sunday",
       "notes": "No plural in normal use"
+    },
+    {
+      "id": "dopo",
+      "italian": "dopo",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "after / later",
+      "notes": ""
+    },
+    {
+      "id": "dopodomani",
+      "italian": "dopodomani",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "the day after tomorrow",
+      "notes": ""
     },
     {
       "id": "dormire",
@@ -5728,6 +7116,16 @@
       "notes": ""
     },
     {
+      "id": "e",
+      "italian": "e",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "eh",
+      "notes": "Closed 'é' (as in 'hey') or open 'è' (as in 'bet'); the accent shows which."
+    },
+    {
       "id": "elefante",
       "italian": "elefante",
       "pos": "noun",
@@ -5810,7 +7208,7 @@
           "en": "Conditional",
           "forms": {
             "io": "entrerei",
-            "tu": "entrerei",
+            "tu": "entraresti",
             "lui": "entrerebbe",
             "noi": "entreremmo",
             "voi": "entrereste",
@@ -6018,6 +7416,16 @@
           }
         }
       }
+    },
+    {
+      "id": "f",
+      "italian": "f",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "eff",
+      "notes": "Sounds like English 'f'."
     },
     {
       "id": "facile",
@@ -6430,7 +7838,7 @@
             "io": "finirò",
             "tu": "finirai",
             "lui": "finirà",
-            "noi": "finishemo",
+            "noi": "finiremo",
             "voi": "finirete",
             "loro": "finiranno"
           }
@@ -6522,6 +7930,16 @@
       "notes": ""
     },
     {
+      "id": "formaggio",
+      "italian": "formaggio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "formaggi",
+      "english": "cheese",
+      "notes": ""
+    },
+    {
       "id": "formica",
       "italian": "formica",
       "pos": "noun",
@@ -6599,6 +8017,16 @@
       "gender": "f",
       "plural": "fragole",
       "english": "strawberry",
+      "notes": ""
+    },
+    {
+      "id": "fratello",
+      "italian": "fratello",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fratelli",
+      "english": "brother",
       "notes": ""
     },
     {
@@ -6682,6 +8110,16 @@
       "notes": ""
     },
     {
+      "id": "g",
+      "italian": "g",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "jee",
+      "notes": "Before e/i sounds like 'j' in 'giro'; before a/o/u sounds like hard 'g' in 'gatto'. 'gh' keeps the hard sound before e/i."
+    },
+    {
       "id": "gallina",
       "italian": "gallina",
       "pos": "noun",
@@ -6742,6 +8180,26 @@
       "notes": "Invariable"
     },
     {
+      "id": "gatto",
+      "italian": "gatto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "gatti",
+      "english": "cat",
+      "notes": ""
+    },
+    {
+      "id": "gelato",
+      "italian": "gelato",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "gelati",
+      "english": "ice cream",
+      "notes": ""
+    },
+    {
       "id": "gelosia",
       "italian": "gelosia",
       "pos": "noun",
@@ -6760,6 +8218,16 @@
       "plural": null,
       "english": "january",
       "notes": "No plural in normal use"
+    },
+    {
+      "id": "gente",
+      "italian": "gente",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "genti",
+      "english": "people",
+      "notes": ""
     },
     {
       "id": "già",
@@ -6913,6 +8381,16 @@
       "gender": "m",
       "plural": "giorni",
       "english": "day",
+      "notes": ""
+    },
+    {
+      "id": "giovane",
+      "italian": "giovane",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "giovani",
+      "english": "young",
       "notes": ""
     },
     {
@@ -7140,6 +8618,16 @@
       "notes": ""
     },
     {
+      "id": "guanto",
+      "italian": "guanto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "guanti",
+      "english": "glove",
+      "notes": ""
+    },
+    {
       "id": "guardare",
       "italian": "guardare",
       "pos": "verb",
@@ -7326,6 +8814,26 @@
           }
         }
       }
+    },
+    {
+      "id": "h",
+      "italian": "h",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "h (silent)",
+      "notes": "Always silent — never pronounced in Italian words. Letter name: 'acca' (used when spelling out)."
+    },
+    {
+      "id": "i",
+      "italian": "i",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "ee",
+      "notes": "Sounds like 'ee' in 'see'."
     },
     {
       "id": "idea",
@@ -7640,6 +9148,90 @@
       "notes": "Invariable"
     },
     {
+      "id": "inghiottire",
+      "italian": "inghiottire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to swallow",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "inghiotto",
+            "tu": "inghiotti",
+            "lui": "inghiotte",
+            "noi": "inghiottiamo",
+            "voi": "inghiottite",
+            "loro": "inghiottono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho inghiottito",
+            "tu": "hai inghiottito",
+            "lui": "ha inghiottito",
+            "noi": "abbiamo inghiottito",
+            "voi": "avete inghiottito",
+            "loro": "hanno inghiottito"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "inghiottivo",
+            "tu": "inghiottivi",
+            "lui": "inghiottiva",
+            "noi": "inghiottivamo",
+            "voi": "inghiottivate",
+            "loro": "inghiottivano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "inghiottirò",
+            "tu": "inghiottirai",
+            "lui": "inghiottirà",
+            "noi": "inghiottiremo",
+            "voi": "inghiottirete",
+            "loro": "inghiottiranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "inghiottirei",
+            "tu": "inghiottiresti",
+            "lui": "inghiottirebbe",
+            "noi": "inghiottiremmo",
+            "voi": "inghiottireste",
+            "loro": "inghiottirebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto inghiottendo",
+            "tu": "stai inghiottendo",
+            "lui": "sta inghiottendo",
+            "noi": "stiamo inghiottendo",
+            "voi": "state inghiottendo",
+            "loro": "stanno inghiottendo"
+          }
+        }
+      }
+    },
+    {
       "id": "ingresso",
       "italian": "ingresso",
       "pos": "noun",
@@ -7754,6 +9346,16 @@
       }
     },
     {
+      "id": "insetto",
+      "italian": "insetto",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "insetti",
+      "english": "insect",
+      "notes": ""
+    },
+    {
       "id": "insieme",
       "italian": "insieme",
       "pos": "adverb",
@@ -7761,6 +9363,16 @@
       "gender": null,
       "plural": null,
       "english": "together",
+      "notes": ""
+    },
+    {
+      "id": "intelligente",
+      "italian": "intelligente",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "intelligenti",
+      "english": "intelligent / clever",
       "notes": ""
     },
     {
@@ -7898,6 +9510,16 @@
       "notes": "Masculine despite the -a ending"
     },
     {
+      "id": "l",
+      "italian": "l",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "ell",
+      "notes": "Sounds like English 'l'."
+    },
+    {
       "id": "la",
       "italian": "la",
       "pos": "article",
@@ -8020,6 +9642,16 @@
           }
         }
       }
+    },
+    {
+      "id": "latte",
+      "italian": "latte",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "latti",
+      "english": "milk",
+      "notes": ""
     },
     {
       "id": "lavanderia",
@@ -8584,6 +10216,16 @@
       "notes": ""
     },
     {
+      "id": "m",
+      "italian": "m",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "em",
+      "notes": "Sounds like English 'm'."
+    },
+    {
       "id": "ma",
       "italian": "ma",
       "pos": "conjunction",
@@ -8601,6 +10243,16 @@
       "gender": "f",
       "plural": "macchine",
       "english": "car",
+      "notes": ""
+    },
+    {
+      "id": "madre",
+      "italian": "madre",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "madri",
+      "english": "mother",
       "notes": ""
     },
     {
@@ -8848,6 +10500,90 @@
       "notes": ""
     },
     {
+      "id": "masticare",
+      "italian": "masticare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to chew",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "mastico",
+            "tu": "mastici",
+            "lui": "mastica",
+            "noi": "masticiamo",
+            "voi": "masticate",
+            "loro": "masticano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho masticato",
+            "tu": "hai masticato",
+            "lui": "ha masticato",
+            "noi": "abbiamo masticato",
+            "voi": "avete masticato",
+            "loro": "hanno masticato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "masticavo",
+            "tu": "masticavi",
+            "lui": "masticava",
+            "noi": "masticavamo",
+            "voi": "masticavate",
+            "loro": "masticavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "masticerò",
+            "tu": "masticerai",
+            "lui": "masticerà",
+            "noi": "masticeremo",
+            "voi": "masticerete",
+            "loro": "masticeranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "masticerei",
+            "tu": "masticeresti",
+            "lui": "masticerebbe",
+            "noi": "masticeremmo",
+            "voi": "masticereste",
+            "loro": "masticerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto masticando",
+            "tu": "stai masticando",
+            "lui": "sta masticando",
+            "noi": "stiamo masticando",
+            "voi": "state masticando",
+            "loro": "stanno masticando"
+          }
+        }
+      }
+    },
+    {
       "id": "mattina",
       "italian": "mattina",
       "pos": "noun",
@@ -8855,6 +10591,16 @@
       "gender": "f",
       "plural": "mattine",
       "english": "morning",
+      "notes": ""
+    },
+    {
+      "id": "medico",
+      "italian": "medico",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "medici",
+      "english": "doctor / physician",
       "notes": ""
     },
     {
@@ -8995,6 +10741,16 @@
       "gender": "m",
       "plural": "messaggi",
       "english": "message",
+      "notes": ""
+    },
+    {
+      "id": "metropolitana",
+      "italian": "metropolitana",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "metropolitane",
+      "english": "underground / metro",
       "notes": ""
     },
     {
@@ -9286,6 +11042,16 @@
       "notes": ""
     },
     {
+      "id": "moglie",
+      "italian": "moglie",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mogli",
+      "english": "wife",
+      "notes": ""
+    },
+    {
       "id": "molto",
       "italian": "molto",
       "pos": "adverb",
@@ -9544,6 +11310,16 @@
       "notes": ""
     },
     {
+      "id": "muscolo",
+      "italian": "muscolo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "muscoli",
+      "english": "muscle",
+      "notes": ""
+    },
+    {
       "id": "museo",
       "italian": "museo",
       "pos": "noun",
@@ -9562,6 +11338,16 @@
       "plural": "musica",
       "english": "music",
       "notes": "Usually singular"
+    },
+    {
+      "id": "n",
+      "italian": "n",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "en",
+      "notes": "Sounds like English 'n'; often nasalises the preceding vowel."
     },
     {
       "id": "nascere",
@@ -9688,6 +11474,26 @@
       "notes": ""
     },
     {
+      "id": "negozio",
+      "italian": "negozio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "negozi",
+      "english": "shop / store",
+      "notes": ""
+    },
+    {
+      "id": "nemmeno",
+      "italian": "nemmeno",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "not even / neither",
+      "notes": ""
+    },
+    {
       "id": "nero",
       "italian": "nero",
       "pos": "adjective",
@@ -9785,6 +11591,16 @@
       "gender": "m",
       "plural": "nomi",
       "english": "name",
+      "notes": ""
+    },
+    {
+      "id": "nonna",
+      "italian": "nonna",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "nonne",
+      "english": "grandmother",
       "notes": ""
     },
     {
@@ -9982,6 +11798,16 @@
       "notes": "Conjunction"
     },
     {
+      "id": "o",
+      "italian": "o",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "oh",
+      "notes": "Closed 'ó' (as in 'no') or open 'ò' (as in 'orbit'); the accent shows which."
+    },
+    {
       "id": "oca",
       "italian": "oca",
       "pos": "noun",
@@ -9990,6 +11816,16 @@
       "plural": "oce",
       "english": "goose",
       "notes": ""
+    },
+    {
+      "id": "occhiali",
+      "italian": "occhiali",
+      "pos": "noun",
+      "article": "gli",
+      "gender": "m",
+      "plural": "occhiali",
+      "english": "glasses / spectacles",
+      "notes": "Plural only"
     },
     {
       "id": "occhio",
@@ -10039,6 +11875,16 @@
       "gender": "f",
       "plural": "olive",
       "english": "olive",
+      "notes": ""
+    },
+    {
+      "id": "ora",
+      "italian": "ora",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "ore",
+      "english": "hour / time",
       "notes": ""
     },
     {
@@ -10236,6 +12082,16 @@
       "notes": "No plural in normal use"
     },
     {
+      "id": "p",
+      "italian": "p",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "pee",
+      "notes": "Sounds like English 'p'."
+    },
+    {
       "id": "pace",
       "italian": "pace",
       "pos": "noun",
@@ -10253,6 +12109,16 @@
       "gender": "f",
       "plural": "padelle",
       "english": "frying pan",
+      "notes": ""
+    },
+    {
+      "id": "padre",
+      "italian": "padre",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "padri",
+      "english": "father",
       "notes": ""
     },
     {
@@ -10360,6 +12226,16 @@
       "notes": ""
     },
     {
+      "id": "palestra",
+      "italian": "palestra",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "palestre",
+      "english": "gym",
+      "notes": ""
+    },
+    {
       "id": "panca",
       "italian": "panca",
       "pos": "noun",
@@ -10390,6 +12266,26 @@
       "notes": "Masculine despite the -a ending"
     },
     {
+      "id": "pane",
+      "italian": "pane",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pani",
+      "english": "bread",
+      "notes": ""
+    },
+    {
+      "id": "panino",
+      "italian": "panino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "panini",
+      "english": "sandwich / roll",
+      "notes": ""
+    },
+    {
       "id": "pantaloni",
       "italian": "pantaloni",
       "pos": "noun",
@@ -10407,6 +12303,26 @@
       "gender": "m",
       "plural": "pappagalli",
       "english": "parrot",
+      "notes": ""
+    },
+    {
+      "id": "parcheggio",
+      "italian": "parcheggio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "parcheggi",
+      "english": "parking / car park",
+      "notes": ""
+    },
+    {
+      "id": "parco",
+      "italian": "parco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "parchi",
+      "english": "park",
       "notes": ""
     },
     {
@@ -10598,6 +12514,16 @@
       }
     },
     {
+      "id": "passaporto",
+      "italian": "passaporto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "passaporti",
+      "english": "passport",
+      "notes": ""
+    },
+    {
       "id": "passare",
       "italian": "passare",
       "pos": "verb",
@@ -10776,6 +12702,16 @@
       "notes": ""
     },
     {
+      "id": "pasta",
+      "italian": "pasta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "paste",
+      "english": "pasta",
+      "notes": ""
+    },
+    {
       "id": "patata",
       "italian": "patata",
       "pos": "noun",
@@ -10786,6 +12722,16 @@
       "notes": ""
     },
     {
+      "id": "patente",
+      "italian": "patente",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "patenti",
+      "english": "driver's licence / license",
+      "notes": ""
+    },
+    {
       "id": "paura",
       "italian": "paura",
       "pos": "noun",
@@ -10793,6 +12739,16 @@
       "gender": "f",
       "plural": "paure",
       "english": "fear",
+      "notes": ""
+    },
+    {
+      "id": "pavimento",
+      "italian": "pavimento",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pavimenti",
+      "english": "floor",
       "notes": ""
     },
     {
@@ -10813,6 +12769,16 @@
       "gender": "f",
       "plural": "pecore",
       "english": "sheep",
+      "notes": ""
+    },
+    {
+      "id": "pelle",
+      "italian": "pelle",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "pelli",
+      "english": "skin",
       "notes": ""
     },
     {
@@ -11168,6 +13134,16 @@
       "notes": ""
     },
     {
+      "id": "pettine",
+      "italian": "pettine",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pettini",
+      "english": "comb",
+      "notes": ""
+    },
+    {
       "id": "petto",
       "italian": "petto",
       "pos": "noun",
@@ -11196,7 +13172,7 @@
             "lui": "gli piace",
             "noi": "ci piace",
             "voi": "vi piace",
-            "loro": "gli piace"
+            "loro": "gli piacciono"
           }
         },
         "passato_prossimo": {
@@ -11356,6 +13332,16 @@
       "notes": ""
     },
     {
+      "id": "piazza",
+      "italian": "piazza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "piazze",
+      "english": "square / plaza",
+      "notes": ""
+    },
+    {
       "id": "piccione",
       "italian": "piccione",
       "pos": "noun",
@@ -11416,6 +13402,16 @@
       "notes": ""
     },
     {
+      "id": "piscina",
+      "italian": "piscina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "piscine",
+      "english": "swimming pool / pool",
+      "notes": ""
+    },
+    {
       "id": "più",
       "italian": "più",
       "pos": "adverb",
@@ -11426,6 +13422,26 @@
       "notes": "Accent is mandatory"
     },
     {
+      "id": "piuttosto",
+      "italian": "piuttosto",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "rather / quite",
+      "notes": ""
+    },
+    {
+      "id": "pizza",
+      "italian": "pizza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "pizze",
+      "english": "pizza",
+      "notes": ""
+    },
+    {
       "id": "poco",
       "italian": "poco",
       "pos": "adverb",
@@ -11433,6 +13449,16 @@
       "gender": null,
       "plural": null,
       "english": "little / not much",
+      "notes": ""
+    },
+    {
+      "id": "poi",
+      "italian": "poi",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "then / afterwards",
       "notes": ""
     },
     {
@@ -11590,6 +13616,16 @@
       }
     },
     {
+      "id": "porto",
+      "italian": "porto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "porti",
+      "english": "port / harbour",
+      "notes": ""
+    },
+    {
       "id": "portone",
       "italian": "portone",
       "pos": "noun",
@@ -11694,6 +13730,16 @@
       }
     },
     {
+      "id": "povero",
+      "italian": "povero",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "poveri",
+      "english": "poor",
+      "notes": ""
+    },
+    {
       "id": "pranzo",
       "italian": "pranzo",
       "pos": "noun",
@@ -11796,6 +13842,90 @@
       "plural": null,
       "english": "you're welcome",
       "notes": "Also used to invite someone to proceed"
+    },
+    {
+      "id": "premere",
+      "italian": "premere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to press",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "premo",
+            "tu": "premi",
+            "lui": "preme",
+            "noi": "premiamo",
+            "voi": "premete",
+            "loro": "premono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho premuto",
+            "tu": "hai premuto",
+            "lui": "ha premuto",
+            "noi": "abbiamo premuto",
+            "voi": "avete premuto",
+            "loro": "hanno premuto"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "premevo",
+            "tu": "premevi",
+            "lui": "premeva",
+            "noi": "premevamo",
+            "voi": "premevate",
+            "loro": "premevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "premerò",
+            "tu": "premerai",
+            "lui": "premerà",
+            "noi": "premeremo",
+            "voi": "premerete",
+            "loro": "premeranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "premerei",
+            "tu": "premeresti",
+            "lui": "premerebbe",
+            "noi": "premeremmo",
+            "voi": "premereste",
+            "loro": "premerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto premendo",
+            "tu": "stai premendo",
+            "lui": "sta premendo",
+            "noi": "stiamo premendo",
+            "voi": "state premendo",
+            "loro": "stanno premendo"
+          }
+        }
+      }
     },
     {
       "id": "prendere",
@@ -12060,6 +14190,90 @@
       }
     },
     {
+      "id": "presentare",
+      "italian": "presentare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to present",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "presento",
+            "tu": "presenti",
+            "lui": "presenta",
+            "noi": "presentiamo",
+            "voi": "presentate",
+            "loro": "presentano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho presentato",
+            "tu": "hai presentato",
+            "lui": "ha presentato",
+            "noi": "abbiamo presentato",
+            "voi": "avete presentato",
+            "loro": "hanno presentato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "presentavo",
+            "tu": "presentavi",
+            "lui": "presentava",
+            "noi": "presentavamo",
+            "voi": "presentavate",
+            "loro": "presentavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "presenterò",
+            "tu": "presenterai",
+            "lui": "presenterà",
+            "noi": "presenteremo",
+            "voi": "presenterete",
+            "loro": "presenteranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "presenterei",
+            "tu": "presenteresti",
+            "lui": "presenterebbe",
+            "noi": "presenteremmo",
+            "voi": "presentereste",
+            "loro": "presenterebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto presentando",
+            "tu": "stai presentando",
+            "lui": "sta presentando",
+            "noi": "stiamo presentando",
+            "voi": "state presentando",
+            "loro": "stanno presentando"
+          }
+        }
+      }
+    },
+    {
       "id": "presto",
       "italian": "presto",
       "pos": "adverb",
@@ -12067,6 +14281,16 @@
       "gender": null,
       "plural": null,
       "english": "early / soon",
+      "notes": ""
+    },
+    {
+      "id": "prima",
+      "italian": "prima",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "before / earlier",
       "notes": ""
     },
     {
@@ -12090,6 +14314,16 @@
       "notes": "1st"
     },
     {
+      "id": "probabilmente",
+      "italian": "probabilmente",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "probably",
+      "notes": ""
+    },
+    {
       "id": "problema",
       "italian": "problema",
       "pos": "noun",
@@ -12107,6 +14341,26 @@
       "gender": "m",
       "plural": "procioni",
       "english": "raccoon",
+      "notes": ""
+    },
+    {
+      "id": "professore",
+      "italian": "professore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "professori",
+      "english": "teacher / professor",
+      "notes": ""
+    },
+    {
+      "id": "profumo",
+      "italian": "profumo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "profumi",
+      "english": "perfume / fragrance",
       "notes": ""
     },
     {
@@ -12172,7 +14426,7 @@
           "en": "Conditional",
           "forms": {
             "io": "prometterei",
-            "tu": "prometterei",
+            "tu": "prometteresti",
             "lui": "prometterebbe",
             "noi": "prometteremmo",
             "voi": "promettereste",
@@ -12192,6 +14446,16 @@
           }
         }
       }
+    },
+    {
+      "id": "proprio",
+      "italian": "proprio",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "exactly / just",
+      "notes": ""
     },
     {
       "id": "prosciutto",
@@ -12306,6 +14570,16 @@
       "plural": "puliti",
       "english": "clean",
       "notes": ""
+    },
+    {
+      "id": "q",
+      "italian": "q",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "koo",
+      "notes": "Always followed by u; 'qu' sounds like 'kw' (qua, quo, qui)."
     },
     {
       "id": "qualcosa",
@@ -12488,6 +14762,16 @@
       "notes": "5th"
     },
     {
+      "id": "r",
+      "italian": "r",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "err (rolled)",
+      "notes": "Rolled/trilled 'r' — tongue tip taps the ridge behind the upper teeth."
+    },
+    {
       "id": "rabbia",
       "italian": "rabbia",
       "pos": "noun",
@@ -12652,6 +14936,16 @@
       "notes": ""
     },
     {
+      "id": "raramente",
+      "italian": "raramente",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "rarely",
+      "notes": ""
+    },
+    {
       "id": "rene",
       "italian": "rene",
       "pos": "noun",
@@ -12660,6 +14954,90 @@
       "plural": "reni",
       "english": "kidneys",
       "notes": ""
+    },
+    {
+      "id": "respirare",
+      "italian": "respirare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to breathe",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "respiro",
+            "tu": "respiri",
+            "lui": "respira",
+            "noi": "respiriamo",
+            "voi": "respirate",
+            "loro": "respirano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho respirato",
+            "tu": "hai respirato",
+            "lui": "ha respirato",
+            "noi": "abbiamo respirato",
+            "voi": "avete respirato",
+            "loro": "hanno respirato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "respiravo",
+            "tu": "respiravi",
+            "lui": "respirava",
+            "noi": "respiravamo",
+            "voi": "respiravate",
+            "loro": "respiravano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "respirerò",
+            "tu": "respirerai",
+            "lui": "respirerà",
+            "noi": "respireremo",
+            "voi": "respirerete",
+            "loro": "respireranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "respirerei",
+            "tu": "respireresti",
+            "lui": "respirerebbe",
+            "noi": "respireremmo",
+            "voi": "respirereste",
+            "loro": "respirerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto respirando",
+            "tu": "stai respirando",
+            "lui": "sta respirando",
+            "noi": "stiamo respirando",
+            "voi": "state respirando",
+            "loro": "stanno respirando"
+          }
+        }
+      }
     },
     {
       "id": "restare",
@@ -12754,6 +15132,100 @@
       "plural": "ricci",
       "english": "hedgehog",
       "notes": ""
+    },
+    {
+      "id": "ricco",
+      "italian": "ricco",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "ricchi",
+      "english": "rich / wealthy",
+      "notes": ""
+    },
+    {
+      "id": "ricevere",
+      "italian": "ricevere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to receive",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "ricevo",
+            "tu": "ricevi",
+            "lui": "riceve",
+            "noi": "riceviamo",
+            "voi": "ricevete",
+            "loro": "ricevono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho ricevuto",
+            "tu": "hai ricevuto",
+            "lui": "ha ricevuto",
+            "noi": "abbiamo ricevuto",
+            "voi": "avete ricevuto",
+            "loro": "hanno ricevuto"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "ricevevo",
+            "tu": "ricevevi",
+            "lui": "riceveva",
+            "noi": "ricevevamo",
+            "voi": "ricevevate",
+            "loro": "ricevevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "riceverò",
+            "tu": "riceverai",
+            "lui": "riceverà",
+            "noi": "riceveremo",
+            "voi": "riceverete",
+            "loro": "riceveranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "riceverei",
+            "tu": "riceveresti",
+            "lui": "riceverebbe",
+            "noi": "riceveremmo",
+            "voi": "ricevereste",
+            "loro": "riceverebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto ricevendo",
+            "tu": "stai ricevendo",
+            "lui": "sta ricevendo",
+            "noi": "stiamo ricevendo",
+            "voi": "state ricevendo",
+            "loro": "stanno ricevendo"
+          }
+        }
+      }
     },
     {
       "id": "ricordare",
@@ -12940,8 +15412,8 @@
             "io": "rimango",
             "tu": "rimani",
             "lui": "resta",
-            "noi": "rimaniamo",
-            "voi": "rimanete",
+            "noi": "restiamo",
+            "voi": "restate",
             "loro": "restano"
           }
         },
@@ -12986,7 +15458,7 @@
           "en": "Conditional",
           "forms": {
             "io": "rimarrei",
-            "tu": "rimarrei",
+            "tu": "rimarresti",
             "lui": "rimarrebbe",
             "noi": "rimaremmo",
             "voi": "rimareste",
@@ -13090,6 +15562,16 @@
           }
         }
       }
+    },
+    {
+      "id": "riso",
+      "italian": "riso",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "risi",
+      "english": "rice",
+      "notes": ""
     },
     {
       "id": "risparmiare",
@@ -13270,6 +15752,16 @@
       "notes": ""
     },
     {
+      "id": "ristorante",
+      "italian": "ristorante",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "ristoranti",
+      "english": "restaurant",
+      "notes": ""
+    },
+    {
       "id": "rivista",
       "italian": "rivista",
       "pos": "noun",
@@ -13340,6 +15832,16 @@
       "notes": ""
     },
     {
+      "id": "s",
+      "italian": "s",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "ess",
+      "notes": "Voiceless 's' at the start of a word or after a consonant; voiced 'z' sound between vowels. 'sc' + e/i sounds like 'sh'."
+    },
+    {
       "id": "sabato",
       "italian": "sabato",
       "pos": "noun",
@@ -13367,6 +15869,16 @@
       "gender": "m",
       "plural": "salami",
       "english": "salami",
+      "notes": ""
+    },
+    {
+      "id": "sale",
+      "italian": "sale",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "sali",
+      "english": "salt",
       "notes": ""
     },
     {
@@ -13474,6 +15986,90 @@
       "notes": ""
     },
     {
+      "id": "salvare",
+      "italian": "salvare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to save / rescue",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "salvo",
+            "tu": "salvi",
+            "lui": "salva",
+            "noi": "salviamo",
+            "voi": "salvate",
+            "loro": "salvano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho salvato",
+            "tu": "hai salvato",
+            "lui": "ha salvato",
+            "noi": "abbiamo salvato",
+            "voi": "avete salvato",
+            "loro": "hanno salvato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "salvavo",
+            "tu": "salvavi",
+            "lui": "salvava",
+            "noi": "salvavamo",
+            "voi": "salvavate",
+            "loro": "salvavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "salverò",
+            "tu": "salverai",
+            "lui": "salverà",
+            "noi": "salveremo",
+            "voi": "salverete",
+            "loro": "salveranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "salverei",
+            "tu": "salveresti",
+            "lui": "salverebbe",
+            "noi": "salveremmo",
+            "voi": "salvereste",
+            "loro": "salverebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto salvando",
+            "tu": "stai salvando",
+            "lui": "sta salvando",
+            "noi": "stiamo salvando",
+            "voi": "state salvando",
+            "loro": "stanno salvando"
+          }
+        }
+      }
+    },
+    {
       "id": "salve",
       "italian": "salve",
       "pos": "interjection",
@@ -13578,6 +16174,16 @@
       }
     },
     {
+      "id": "sapone",
+      "italian": "sapone",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "saponi",
+      "english": "soap",
+      "notes": ""
+    },
+    {
       "id": "sardina",
       "italian": "sardina",
       "pos": "noun",
@@ -13626,6 +16232,90 @@
       "plural": "scarafaggi",
       "english": "cockroach",
       "notes": ""
+    },
+    {
+      "id": "scaricare",
+      "italian": "scaricare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to download",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "scarico",
+            "tu": "scarici",
+            "lui": "scarica",
+            "noi": "scariciamo",
+            "voi": "scaricate",
+            "loro": "scaricano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho scaricato",
+            "tu": "hai scaricato",
+            "lui": "ha scaricato",
+            "noi": "abbiamo scaricato",
+            "voi": "avete scaricato",
+            "loro": "hanno scaricato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "scaricavo",
+            "tu": "scaricavi",
+            "lui": "scaricava",
+            "noi": "scaricavamo",
+            "voi": "scaricavate",
+            "loro": "scaricavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "scaricerò",
+            "tu": "scaricerai",
+            "lui": "scaricerà",
+            "noi": "scariceremo",
+            "voi": "scaricerete",
+            "loro": "scariceranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "scaricerei",
+            "tu": "scariceresti",
+            "lui": "scaricerebbe",
+            "noi": "scariceremmo",
+            "voi": "scaricereste",
+            "loro": "scaricerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto scaricando",
+            "tu": "stai scaricando",
+            "lui": "sta scaricando",
+            "noi": "stiamo scaricando",
+            "voi": "state scaricando",
+            "loro": "stanno scaricando"
+          }
+        }
+      }
     },
     {
       "id": "scarpa",
@@ -14166,7 +16856,7 @@
           "en": "Conditional",
           "forms": {
             "io": "seguirei",
-            "tu": "seguirei",
+            "tu": "seguiresti",
             "lui": "seguirebbe",
             "noi": "seguiremmo",
             "voi": "seguireste",
@@ -14260,7 +16950,7 @@
           "en": "Conditional",
           "forms": {
             "io": "sembrerei",
-            "tu": "sembrerei",
+            "tu": "sembraresti",
             "lui": "sembrerebbe",
             "noi": "sembreremmo",
             "voi": "sembrereste",
@@ -14620,6 +17310,26 @@
       "notes": "Accent distinguishes it from the pronoun 'si'"
     },
     {
+      "id": "sicuramente",
+      "italian": "sicuramente",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "surely / definitely",
+      "notes": ""
+    },
+    {
+      "id": "simpatico",
+      "italian": "simpatico",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "simpatici",
+      "english": "nice / likable",
+      "notes": ""
+    },
+    {
       "id": "soffitta",
       "italian": "soffitta",
       "pos": "noun",
@@ -14744,6 +17454,90 @@
       "notes": "Plural rare"
     },
     {
+      "id": "sollevare",
+      "italian": "sollevare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to lift / raise",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "sollevo",
+            "tu": "sollevi",
+            "lui": "solleva",
+            "noi": "solleviamo",
+            "voi": "sollevate",
+            "loro": "sollevano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho sollevato",
+            "tu": "hai sollevato",
+            "lui": "ha sollevato",
+            "noi": "abbiamo sollevato",
+            "voi": "avete sollevato",
+            "loro": "hanno sollevato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "sollevavo",
+            "tu": "sollevavi",
+            "lui": "sollevava",
+            "noi": "sollevavamo",
+            "voi": "sollevavate",
+            "loro": "sollevavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "solleverò",
+            "tu": "solleverai",
+            "lui": "solleverà",
+            "noi": "solleveremo",
+            "voi": "solleverete",
+            "loro": "solleveranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "solleverei",
+            "tu": "solleveresti",
+            "lui": "solleverebbe",
+            "noi": "solleveremmo",
+            "voi": "sollevereste",
+            "loro": "solleverebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto sollevando",
+            "tu": "stai sollevando",
+            "lui": "sta sollevando",
+            "noi": "stiamo sollevando",
+            "voi": "state sollevando",
+            "loro": "stanno sollevando"
+          }
+        }
+      }
+    },
+    {
       "id": "solo",
       "italian": "solo",
       "pos": "adverb",
@@ -14761,6 +17555,16 @@
       "gender": "m",
       "plural": "sopraccigli",
       "english": "eyebrow",
+      "notes": ""
+    },
+    {
+      "id": "sorella",
+      "italian": "sorella",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "sorelle",
+      "english": "sister",
       "notes": ""
     },
     {
@@ -15526,6 +18330,110 @@
       "notes": ""
     },
     {
+      "id": "stadio",
+      "italian": "stadio",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "stadi",
+      "english": "stadium",
+      "notes": ""
+    },
+    {
+      "id": "stampare",
+      "italian": "stampare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to print",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "stampo",
+            "tu": "stampi",
+            "lui": "stampa",
+            "noi": "stampiamo",
+            "voi": "stampate",
+            "loro": "stampano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho stampato",
+            "tu": "hai stampato",
+            "lui": "ha stampato",
+            "noi": "abbiamo stampato",
+            "voi": "avete stampato",
+            "loro": "hanno stampato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "stampavo",
+            "tu": "stampavi",
+            "lui": "stampava",
+            "noi": "stampavamo",
+            "voi": "stampavate",
+            "loro": "stampavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "stamperò",
+            "tu": "stamperai",
+            "lui": "stamperà",
+            "noi": "stamperemo",
+            "voi": "stamperete",
+            "loro": "stamperanno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "stamperei",
+            "tu": "stamperesti",
+            "lui": "stamperebbe",
+            "noi": "stamperemmo",
+            "voi": "stampereste",
+            "loro": "stamperebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto stampando",
+            "tu": "stai stampando",
+            "lui": "sta stampando",
+            "noi": "stiamo stampando",
+            "voi": "state stampando",
+            "loro": "stanno stampando"
+          }
+        }
+      }
+    },
+    {
+      "id": "stanco",
+      "italian": "stanco",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "stanchi",
+      "english": "tired",
+      "notes": ""
+    },
+    {
       "id": "stare",
       "italian": "stare",
       "pos": "verb",
@@ -15878,6 +18786,16 @@
       "notes": "Preposition"
     },
     {
+      "id": "subito",
+      "italian": "subito",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "immediately / right away",
+      "notes": ""
+    },
+    {
       "id": "succedere",
       "italian": "succedere",
       "pos": "verb",
@@ -15940,7 +18858,7 @@
           "en": "Conditional",
           "forms": {
             "io": "succederei",
-            "tu": "succederei",
+            "tu": "succederesti",
             "lui": "succederebbe",
             "noi": "succederemmo",
             "voi": "succedereste",
@@ -15960,6 +18878,16 @@
           }
         }
       }
+    },
+    {
+      "id": "succo",
+      "italian": "succo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "succhi",
+      "english": "juice",
+      "notes": ""
     },
     {
       "id": "suonare",
@@ -16046,6 +18974,16 @@
       }
     },
     {
+      "id": "supermercato",
+      "italian": "supermercato",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "supermercati",
+      "english": "supermarket",
+      "notes": ""
+    },
+    {
       "id": "svegliarsi",
       "italian": "svegliarsi",
       "pos": "verb",
@@ -16130,6 +19068,16 @@
       }
     },
     {
+      "id": "t",
+      "italian": "t",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "tee",
+      "notes": "Like English 't', but dental (tongue against teeth) and never aspirated."
+    },
+    {
       "id": "tacchino",
       "italian": "tacchino",
       "pos": "noun",
@@ -16167,6 +19115,16 @@
       "gender": null,
       "plural": null,
       "english": "so much / a lot",
+      "notes": ""
+    },
+    {
+      "id": "tappeto",
+      "italian": "tappeto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tappeti",
+      "english": "carpet / rug",
       "notes": ""
     },
     {
@@ -16230,6 +19188,16 @@
       "notes": ""
     },
     {
+      "id": "tè",
+      "italian": "tè",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tè",
+      "english": "tea",
+      "notes": "Invariable in plural"
+    },
+    {
       "id": "teatro",
       "italian": "teatro",
       "pos": "noun",
@@ -16287,6 +19255,16 @@
       "gender": "m",
       "plural": "tempi",
       "english": "time",
+      "notes": ""
+    },
+    {
+      "id": "tenda",
+      "italian": "tenda",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "tende",
+      "english": "tent / curtain",
       "notes": ""
     },
     {
@@ -16394,6 +19372,16 @@
       "notes": ""
     },
     {
+      "id": "testuggine",
+      "italian": "testuggine",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "testuggini",
+      "english": "tortoise",
+      "notes": ""
+    },
+    {
       "id": "tetto",
       "italian": "tetto",
       "pos": "noun",
@@ -16422,6 +19410,90 @@
       "plural": "tipi",
       "english": "type / kind",
       "notes": ""
+    },
+    {
+      "id": "toccare",
+      "italian": "toccare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to touch",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "tocco",
+            "tu": "tocci",
+            "lui": "tocca",
+            "noi": "tocciamo",
+            "voi": "toccate",
+            "loro": "toccano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho toccato",
+            "tu": "hai toccato",
+            "lui": "ha toccato",
+            "noi": "abbiamo toccato",
+            "voi": "avete toccato",
+            "loro": "hanno toccato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "toccavo",
+            "tu": "toccavi",
+            "lui": "toccava",
+            "noi": "toccavamo",
+            "voi": "toccavate",
+            "loro": "toccavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "toccerò",
+            "tu": "toccerai",
+            "lui": "toccerà",
+            "noi": "tocceremo",
+            "voi": "toccerete",
+            "loro": "tocceranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "toccerei",
+            "tu": "tocceresti",
+            "lui": "toccerebbe",
+            "noi": "tocceremmo",
+            "voi": "toccereste",
+            "loro": "toccerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto toccando",
+            "tu": "stai toccando",
+            "lui": "sta toccando",
+            "noi": "stiamo toccando",
+            "voi": "state toccando",
+            "loro": "stanno toccando"
+          }
+        }
+      }
     },
     {
       "id": "togliere",
@@ -16622,6 +19694,16 @@
       "notes": ""
     },
     {
+      "id": "torta",
+      "italian": "torta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "torte",
+      "english": "cake",
+      "notes": ""
+    },
+    {
       "id": "tostapane",
       "italian": "tostapane",
       "pos": "noun",
@@ -16724,6 +19806,16 @@
           }
         }
       }
+    },
+    {
+      "id": "traffico",
+      "italian": "traffico",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "traffici",
+      "english": "traffic",
+      "notes": ""
     },
     {
       "id": "tramonto",
@@ -16960,6 +20052,16 @@
       "notes": ""
     },
     {
+      "id": "u",
+      "italian": "u",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "oo",
+      "notes": "Sounds like 'oo' in 'moon'."
+    },
+    {
       "id": "uccello",
       "italian": "uccello",
       "pos": "noun",
@@ -16967,6 +20069,16 @@
       "gender": "m",
       "plural": "uccelli",
       "english": "bird",
+      "notes": ""
+    },
+    {
+      "id": "ufficio",
+      "italian": "ufficio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "uffici",
+      "english": "office",
       "notes": ""
     },
     {
@@ -17070,6 +20182,90 @@
       "notes": ""
     },
     {
+      "id": "usare",
+      "italian": "usare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to use",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "uso",
+            "tu": "usi",
+            "lui": "usa",
+            "noi": "usiamo",
+            "voi": "usate",
+            "loro": "usano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho usato",
+            "tu": "hai usato",
+            "lui": "ha usato",
+            "noi": "abbiamo usato",
+            "voi": "avete usato",
+            "loro": "hanno usato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "usavo",
+            "tu": "usavi",
+            "lui": "usava",
+            "noi": "usavamo",
+            "voi": "usavate",
+            "loro": "usavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "userò",
+            "tu": "userai",
+            "lui": "userà",
+            "noi": "useremo",
+            "voi": "userete",
+            "loro": "useranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "userei",
+            "tu": "useresti",
+            "lui": "userebbe",
+            "noi": "useremmo",
+            "voi": "usereste",
+            "loro": "userebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto usando",
+            "tu": "stai usando",
+            "lui": "sta usando",
+            "noi": "stiamo usando",
+            "voi": "state usando",
+            "loro": "stanno usando"
+          }
+        }
+      }
+    },
+    {
       "id": "uscire",
       "italian": "uscire",
       "pos": "verb",
@@ -17162,6 +20358,16 @@
       "plural": "uve",
       "english": "grapes",
       "notes": ""
+    },
+    {
+      "id": "v",
+      "italian": "v",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "voo",
+      "notes": "Sounds like English 'v' (voiced labiodental)."
     },
     {
       "id": "vabbè",
@@ -17526,6 +20732,16 @@
       "notes": ""
     },
     {
+      "id": "veramente",
+      "italian": "veramente",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "truly / really",
+      "notes": ""
+    },
+    {
       "id": "verde",
       "italian": "verde",
       "pos": "adjective",
@@ -17564,6 +20780,90 @@
       "plural": null,
       "english": "towards",
       "notes": "Preposition"
+    },
+    {
+      "id": "vestire",
+      "italian": "vestire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to dress / wear",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "vesto",
+            "tu": "vesti",
+            "lui": "veste",
+            "noi": "vestiamo",
+            "voi": "vestite",
+            "loro": "vestono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho vestito",
+            "tu": "hai vestito",
+            "lui": "ha vestito",
+            "noi": "abbiamo vestito",
+            "voi": "avete vestito",
+            "loro": "hanno vestito"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "vestivo",
+            "tu": "vestivi",
+            "lui": "vestiva",
+            "noi": "vestivamo",
+            "voi": "vestivate",
+            "loro": "vestivano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "vestirò",
+            "tu": "vestirai",
+            "lui": "vestirà",
+            "noi": "vestiremo",
+            "voi": "vestirete",
+            "loro": "vestiranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "vestirei",
+            "tu": "vestiresti",
+            "lui": "vestirebbe",
+            "noi": "vestiremmo",
+            "voi": "vestireste",
+            "loro": "vestirebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto vestendo",
+            "tu": "stai vestendo",
+            "lui": "sta vestendo",
+            "noi": "stiamo vestendo",
+            "voi": "state vestendo",
+            "loro": "stanno vestendo"
+          }
+        }
+      }
     },
     {
       "id": "vestirsi",
@@ -17650,6 +20950,16 @@
       }
     },
     {
+      "id": "vestito",
+      "italian": "vestito",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vestiti",
+      "english": "suit / clothes",
+      "notes": ""
+    },
+    {
       "id": "vi",
       "italian": "vi",
       "pos": "pronoun",
@@ -17658,6 +20968,16 @@
       "plural": null,
       "english": "to you (plural)",
       "notes": "Pronominal adverb"
+    },
+    {
+      "id": "via",
+      "italian": "via",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "vie",
+      "english": "street / way",
+      "notes": ""
     },
     {
       "id": "viaggiare",
@@ -17866,6 +21186,16 @@
           }
         }
       }
+    },
+    {
+      "id": "vino",
+      "italian": "vino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vini",
+      "english": "wine",
+      "notes": ""
     },
     {
       "id": "viola",
@@ -18302,6 +21632,26 @@
       "plural": "yogurt",
       "english": "yogurt",
       "notes": "Invariable in the plural (also \"yogur\")"
+    },
+    {
+      "id": "z",
+      "italian": "z",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "zza (tsa)",
+      "notes": "Sounds like 'ts' in 'bits' or 'dz' in 'beans'; 'zz' is long (geminate)."
+    },
+    {
+      "id": "zaino",
+      "italian": "zaino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "zaini",
+      "english": "backpack / rucksack",
+      "notes": ""
     },
     {
       "id": "zanzara",

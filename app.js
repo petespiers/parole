@@ -98,7 +98,7 @@
   const POS_LABEL = {
     noun: 'Noun', verb: 'Verb', adjective: 'Adjective', adverb: 'Adverb',
     pronoun: 'Pronoun', preposition: 'Preposition', conjunction: 'Conjunction',
-    interjection: 'Interjection', article: 'Article', number: 'Number', other: 'Other',
+    interjection: 'Interjection', article: 'Article', number: 'Number', letter: 'Letter', other: 'Other',
   };
   const kindOf = (p) => POS_LABEL[String(p.pos || '').toLowerCase()] || 'Other';
 
@@ -122,19 +122,11 @@
 
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24);
 
-  // all conjugated forms of a verb, flattened to one string for the search haystack
-  const conjugationText = (p) => {
-    if (!p.conjugations) return '';
-    return Object.values(p.conjugations)
-      .map(t => Object.values(t.forms || {}).join(' '))
-      .join(' ');
-  };
-
   /* ---------- filtering ---------- */
   // The chip row is deliberately fixed: "All", "Verbs" (when the data
   // contains verbs) and "My Words" (user-added words). Other parts of
   // speech no longer get a chip — they are shown in the notes field on
-  // the card instead, and can still be found via search.
+  // the card instead.
   function kinds() {
     const chips = [{ label: 'All', kind: 'All' }];
     if (state.all.some(p => p.kind === 'Verb')) chips.push({ label: 'Verbs', kind: 'Verb' });
@@ -148,8 +140,9 @@
       if (state.favOnly && !state.favourites.has(p.id)) return false;
       if (state.kind !== 'All' && p.kind !== state.kind) return false;
       if (q) {
-        const hay = `${p.italian} ${p.english} ${p.plural} ${p.notes} ${p.kind} ${p.tags.join(' ')} ${conjugationText(p)}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+        // search only the Italian word and its English translation, and
+        // only as a prefix: typing "c" lists words starting with "c"
+        if (!p.italian.toLowerCase().startsWith(q) && !p.english.toLowerCase().startsWith(q)) return false;
       }
       return true;
     });

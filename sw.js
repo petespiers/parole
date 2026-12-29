@@ -1,4 +1,4 @@
-const CACHE = 'parole-v38';
+const CACHE = 'parole-v39';
 
 const SHELL = [
   './',
