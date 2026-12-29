@@ -46,7 +46,9 @@ async function networkFirst(req) {
   const cache = await caches.open(CACHE);
   try {
     const fresh = await fetch(req);
-    cache.put(req, fresh.clone());
+    // Clone synchronously, before the body can be consumed by the page.
+    const copy = fresh.clone();
+    cache.put(req, copy).catch(() => {});
     return fresh;
   } catch {
     return (await cache.match(req)) || Response.error();
@@ -58,7 +60,11 @@ async function cacheFirst(req) {
   if (cached) return cached;
   try {
     const fresh = await fetch(req);
-    if (fresh && fresh.ok) caches.open(CACHE).then((c) => c.put(req, fresh.clone()));
+    if (fresh && fresh.ok) {
+      // Clone synchronously, before the body can be consumed by the page.
+      const copy = fresh.clone();
+      caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+    }
     return fresh;
   } catch {
     return Response.error();

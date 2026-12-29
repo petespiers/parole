@@ -6,7 +6,7 @@ A personal dictionary of Italian words with English translations — a tiny, zer
 
 ## Features
 
-- 📚 **600+ words** — nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions, interjections, articles and numbers
+- 📚 **1,100+ words** — nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions, interjections, articles, numbers and the alphabet
 - 🔤 **Grammar at a glance** — every noun shows its gender, definite article and plural form
 - ➕ **Add your own words** — the ＋ button opens a form where you can type a word (Italian, English translation and notes) and save it to your device in the My Words group
 - 🔍 **Instant search** across Italian, English, notes, and conjugated verb forms
@@ -113,7 +113,7 @@ All words live in [`words.json`](words.json). Each entry looks like:
 - **No categories.** The old category dimension has been replaced by `pos` (part of speech).
 - **Alphabetical.** Entries are kept in alphabetical order by headword.
 - **Lowercase headwords.** Trailing punctuation is stripped from interjections.
-- **Controlled `pos` vocabulary:** `noun`, `verb`, `adjective`, `adverb`, `pronoun`, `preposition`, `conjunction`, `interjection`, `article`, `number`, `other`. Anything unrecognised is shown as *Other*.
+- **Controlled `pos` vocabulary:** `noun`, `verb`, `adjective`, `adverb`, `pronoun`, `preposition`, `conjunction`, `interjection`, `article`, `number`, `letter`, `other`. Anything unrecognised is shown as *Other*.
 - **Numbers are trimmed.** Cardinals and ordinals are kept for 1–20 and the round values above that (30, 40, … 100, 500, 1000, …). Compound "in-between" values such as 23 or 57 are omitted — they are derivable from the ones kept.
 
 Verb entries can include a `conjugations` object keyed by tense, each with a `label`, optional English `en` name, and a `forms` object mapping person (`io`, `tu`, `lui`, `noi`, `voi`, `loro`) to the conjugated form. Conjugated forms are included in search.
