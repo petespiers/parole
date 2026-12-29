@@ -220,6 +220,26 @@
       "notes": ""
     },
     {
+      "id": "aereo",
+      "italian": "aereo",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "aerei",
+      "english": "airplane",
+      "notes": ""
+    },
+    {
+      "id": "aeroporto",
+      "italian": "aeroporto",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "aeroporti",
+      "english": "airport",
+      "notes": ""
+    },
+    {
       "id": "agnello",
       "italian": "agnello",
       "pos": "noun",
@@ -331,6 +351,16 @@
       "gender": null,
       "plural": null,
       "english": "help!",
+      "notes": ""
+    },
+    {
+      "id": "alba",
+      "italian": "alba",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "albe",
+      "english": "dawn",
       "notes": ""
     },
     {
@@ -596,6 +626,26 @@
       }
     },
     {
+      "id": "amicizia",
+      "italian": "amicizia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "amicizie",
+      "english": "friendship",
+      "notes": ""
+    },
+    {
+      "id": "amore",
+      "italian": "amore",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "amori",
+      "english": "love",
+      "notes": ""
+    },
+    {
       "id": "anatra",
       "italian": "anatra",
       "pos": "noun",
@@ -720,6 +770,16 @@
       }
     },
     {
+      "id": "anello",
+      "italian": "anello",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "anelli",
+      "english": "ring",
+      "notes": ""
+    },
+    {
       "id": "anfiteatro",
       "italian": "anfiteatro",
       "pos": "noun",
@@ -740,6 +800,16 @@
       "notes": ""
     },
     {
+      "id": "ansioso",
+      "italian": "ansioso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "ansiosi",
+      "english": "anxious",
+      "notes": ""
+    },
+    {
       "id": "ape",
       "italian": "ape",
       "pos": "noun",
@@ -757,6 +827,16 @@
       "gender": null,
       "plural": "aperti",
       "english": "open",
+      "notes": ""
+    },
+    {
+      "id": "appena",
+      "italian": "appena",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "just / barely / as soon as",
       "notes": ""
     },
     {
@@ -914,6 +994,16 @@
       "notes": ""
     },
     {
+      "id": "arcobaleno",
+      "italian": "arcobaleno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "arcobaleni",
+      "english": "rainbow",
+      "notes": ""
+    },
+    {
       "id": "argento",
       "italian": "argento",
       "pos": "noun",
@@ -924,6 +1014,16 @@
       "notes": "Metallic"
     },
     {
+      "id": "aria",
+      "italian": "aria",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "arie",
+      "english": "air",
+      "notes": ""
+    },
+    {
       "id": "armadio",
       "italian": "armadio",
       "pos": "noun",
@@ -931,6 +1031,16 @@
       "gender": "m",
       "plural": "armadi",
       "english": "wardrobe",
+      "notes": ""
+    },
+    {
+      "id": "arrabbiato",
+      "italian": "arrabbiato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "arrabbiati",
+      "english": "angry",
       "notes": ""
     },
     {
@@ -1035,6 +1145,26 @@
       "gender": "f",
       "plural": "ascelle",
       "english": "armpit",
+      "notes": ""
+    },
+    {
+      "id": "ascensore",
+      "italian": "ascensore",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "ascensori",
+      "english": "elevator",
+      "notes": ""
+    },
+    {
+      "id": "asciutto",
+      "italian": "asciutto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "asciutti",
+      "english": "dry",
       "notes": ""
     },
     {
@@ -1300,6 +1430,16 @@
       }
     },
     {
+      "id": "auto",
+      "italian": "auto",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "auto",
+      "english": "car",
+      "notes": "Invariable; short for automobile"
+    },
+    {
       "id": "autunno",
       "italian": "autunno",
       "pos": "noun",
@@ -1401,6 +1541,16 @@
       "gender": null,
       "plural": "azzurri",
       "english": "light blue",
+      "notes": ""
+    },
+    {
+      "id": "bagnato",
+      "italian": "bagnato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "bagnati",
+      "english": "wet / soaked",
       "notes": ""
     },
     {
@@ -1516,6 +1666,16 @@
           }
         }
       }
+    },
+    {
+      "id": "banana",
+      "italian": "banana",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "banane",
+      "english": "banana",
+      "notes": ""
     },
     {
       "id": "basilica",
@@ -1672,6 +1832,16 @@
       "notes": ""
     },
     {
+      "id": "biglietto",
+      "italian": "biglietto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "biglietti",
+      "english": "ticket",
+      "notes": ""
+    },
+    {
       "id": "biscotto",
       "italian": "biscotto",
       "pos": "noun",
@@ -1692,7 +1862,7 @@
       "notes": "The primary colour · Invariable"
     },
     {
-      "id": "bo",
+      "id": "bo'",
       "italian": "bo'",
       "pos": "interjection",
       "article": null,
@@ -1732,6 +1902,26 @@
       "notes": "Dark red, used for wine and leather · Invariable"
     },
     {
+      "id": "borsa",
+      "italian": "borsa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "borse",
+      "english": "bag / purse",
+      "notes": ""
+    },
+    {
+      "id": "bottiglia",
+      "italian": "bottiglia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "bottiglie",
+      "english": "bottle",
+      "notes": ""
+    },
+    {
       "id": "braccio",
       "italian": "braccio",
       "pos": "noun",
@@ -1740,6 +1930,16 @@
       "plural": "braccia",
       "english": "arm",
       "notes": "Plural is feminine \"le braccia\" (or masculine \"i bracci\"); \"braccia\" is the common literary form"
+    },
+    {
+      "id": "brina",
+      "italian": "brina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "brina",
+      "english": "frost / hoarfrost",
+      "notes": "Invariable"
     },
     {
       "id": "broccolo",
@@ -2020,6 +2220,16 @@
       }
     },
     {
+      "id": "camicia",
+      "italian": "camicia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "camicie",
+      "english": "shirt",
+      "notes": ""
+    },
+    {
       "id": "cammello",
       "italian": "cammello",
       "pos": "noun",
@@ -2114,6 +2324,16 @@
       }
     },
     {
+      "id": "campagna",
+      "italian": "campagna",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "campagne",
+      "english": "countryside",
+      "notes": ""
+    },
+    {
       "id": "campanile",
       "italian": "campanile",
       "pos": "noun",
@@ -2142,6 +2362,90 @@
       "plural": "canguri",
       "english": "kangaroo",
       "notes": ""
+    },
+    {
+      "id": "cantare",
+      "italian": "cantare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to sing",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "canto",
+            "tu": "canti",
+            "lui": "canta",
+            "noi": "cantiamo",
+            "voi": "cantate",
+            "loro": "cantano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho cantato",
+            "tu": "hai cantato",
+            "lui": "ha cantato",
+            "noi": "abbiamo cantato",
+            "voi": "avete cantato",
+            "loro": "hanno cantato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "cantavo",
+            "tu": "cantavi",
+            "lui": "cantava",
+            "noi": "cantavamo",
+            "voi": "cantavate",
+            "loro": "cantavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "canterò",
+            "tu": "canterai",
+            "lui": "canterà",
+            "noi": "canteremo",
+            "voi": "canterete",
+            "loro": "canteranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "canterei",
+            "tu": "canterei",
+            "lui": "canterebbe",
+            "noi": "canteremmo",
+            "voi": "cantereste",
+            "loro": "canterebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto cantando",
+            "tu": "stai cantando",
+            "lui": "sta cantando",
+            "noi": "stiamo cantando",
+            "voi": "state cantando",
+            "loro": "stanno cantando"
+          }
+        }
+      }
     },
     {
       "id": "cantina",
@@ -2255,6 +2559,26 @@
       "gender": "f",
       "plural": "cappelle",
       "english": "the chapel",
+      "notes": ""
+    },
+    {
+      "id": "cappello",
+      "italian": "cappello",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cappelli",
+      "english": "hat",
+      "notes": ""
+    },
+    {
+      "id": "cappotto",
+      "italian": "cappotto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cappotti",
+      "english": "coat",
       "notes": ""
     },
     {
@@ -2406,6 +2730,16 @@
       "plural": "celesti",
       "english": "sky blue",
       "notes": "Lighter than azzurro · Invariable for gender; plural -i"
+    },
+    {
+      "id": "cena",
+      "italian": "cena",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cene",
+      "english": "dinner",
+      "notes": ""
     },
     {
       "id": "cenare",
@@ -2834,6 +3168,16 @@
       }
     },
     {
+      "id": "chiave",
+      "italian": "chiave",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "chiavi",
+      "english": "key",
+      "notes": ""
+    },
+    {
       "id": "chiedere",
       "italian": "chiedere",
       "pos": "verb",
@@ -3022,6 +3366,16 @@
       "notes": ""
     },
     {
+      "id": "ci",
+      "italian": "ci",
+      "pos": "pronoun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "there (place) / to it",
+      "notes": "Pronominal adverb"
+    },
+    {
       "id": "ciao",
       "italian": "ciao",
       "pos": "interjection",
@@ -3029,6 +3383,26 @@
       "gender": null,
       "plural": null,
       "english": "hi",
+      "notes": ""
+    },
+    {
+      "id": "cibo",
+      "italian": "cibo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cibi",
+      "english": "food",
+      "notes": ""
+    },
+    {
+      "id": "cielo",
+      "italian": "cielo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cieli",
+      "english": "sky",
       "notes": ""
     },
     {
@@ -3050,6 +3424,16 @@
       "plural": "cigni",
       "english": "swan",
       "notes": ""
+    },
+    {
+      "id": "cinema",
+      "italian": "cinema",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cinema",
+      "english": "cinema",
+      "notes": "Invariable"
     },
     {
       "id": "cinquanta",
@@ -3102,6 +3486,16 @@
       "notes": "500"
     },
     {
+      "id": "città",
+      "italian": "città",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "città",
+      "english": "city / town",
+      "notes": "Invariable"
+    },
+    {
       "id": "coccinella",
       "italian": "coccinella",
       "pos": "noun",
@@ -3130,6 +3524,16 @@
       "plural": "coglioni",
       "english": "dickhead / idiot",
       "notes": "VULGAR insult; literally refers to male anatomy. Also used jokingly among close friends ('che coglione!'). Offensive with strangers"
+    },
+    {
+      "id": "colazione",
+      "italian": "colazione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "colazioni",
+      "english": "breakfast",
+      "notes": ""
     },
     {
       "id": "collo",
@@ -3286,6 +3690,100 @@
       "notes": ""
     },
     {
+      "id": "comparire",
+      "italian": "comparire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to appear",
+      "notes": "Takes essere as auxiliary",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "comparo",
+            "tu": "compari",
+            "lui": "compare",
+            "noi": "compariamo",
+            "voi": "comparite",
+            "loro": "compariscono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "sono comparso/a",
+            "tu": "sei comparso/a",
+            "lui": "è comparso",
+            "noi": "siamo comparsi",
+            "voi": "siete comparsi",
+            "loro": "sono comparsi"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "comparivo",
+            "tu": "comparivi",
+            "lui": "compariva",
+            "noi": "comparivamo",
+            "voi": "comparivate",
+            "loro": "comparivano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "comparirò",
+            "tu": "comparirai",
+            "lui": "comparirà",
+            "noi": "compariremo",
+            "voi": "comparirete",
+            "loro": "compariranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "comparirei",
+            "tu": "comparirei",
+            "lui": "comparirebbe",
+            "noi": "compariremmo",
+            "voi": "comparireste",
+            "loro": "comparirebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto comparendo",
+            "tu": "stai comparendo",
+            "lui": "sta comparendo",
+            "noi": "stiamo comparendo",
+            "voi": "state comparendo",
+            "loro": "stanno comparendo"
+          }
+        }
+      }
+    },
+    {
+      "id": "compleanno",
+      "italian": "compleanno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "compleanni",
+      "english": "birthday",
+      "notes": ""
+    },
+    {
       "id": "comprare",
       "italian": "comprare",
       "pos": "verb",
@@ -3368,6 +3866,16 @@
           }
         }
       }
+    },
+    {
+      "id": "computer",
+      "italian": "computer",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "computer",
+      "english": "computer",
+      "notes": "Invariable"
     },
     {
       "id": "con",
@@ -3568,6 +4076,16 @@
       }
     },
     {
+      "id": "contento",
+      "italian": "contento",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "contenti",
+      "english": "happy / glad",
+      "notes": ""
+    },
+    {
       "id": "continuare",
       "italian": "continuare",
       "pos": "verb",
@@ -3669,6 +4187,16 @@
       "gender": "f",
       "plural": "cornacchie",
       "english": "crow / magpie",
+      "notes": ""
+    },
+    {
+      "id": "corpo",
+      "italian": "corpo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "corpi",
+      "english": "body",
       "notes": ""
     },
     {
@@ -3783,6 +4311,16 @@
       "gender": null,
       "plural": "corti",
       "english": "short (length)",
+      "notes": ""
+    },
+    {
+      "id": "cosa",
+      "italian": "cosa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cose",
+      "english": "thing",
       "notes": ""
     },
     {
@@ -4118,6 +4656,26 @@
       }
     },
     {
+      "id": "cugina",
+      "italian": "cugina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cugine",
+      "english": "cousin (f)",
+      "notes": ""
+    },
+    {
+      "id": "cugino",
+      "italian": "cugino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cugini",
+      "english": "cousin (m)",
+      "notes": ""
+    },
+    {
       "id": "cuore",
       "italian": "cuore",
       "pos": "noun",
@@ -4252,6 +4810,16 @@
       "notes": ""
     },
     {
+      "id": "debole",
+      "italian": "debole",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "deboli",
+      "english": "weak / feeble",
+      "notes": ""
+    },
+    {
       "id": "decennio",
       "italian": "decennio",
       "pos": "noun",
@@ -4289,6 +4857,16 @@
       "gender": "m",
       "plural": "delfini",
       "english": "dolphin",
+      "notes": ""
+    },
+    {
+      "id": "deluso",
+      "italian": "deluso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "delusi",
+      "english": "disappointed",
       "notes": ""
     },
     {
@@ -4704,6 +5282,16 @@
       "notes": ""
     },
     {
+      "id": "diverso",
+      "italian": "diverso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "diversi",
+      "english": "different",
+      "notes": ""
+    },
+    {
       "id": "divertirsi",
       "italian": "divertirsi",
       "pos": "verb",
@@ -4816,6 +5404,16 @@
       "plural": null,
       "english": "twelve",
       "notes": "12"
+    },
+    {
+      "id": "domanda",
+      "italian": "domanda",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "domande",
+      "english": "question",
+      "notes": ""
     },
     {
       "id": "domandare",
@@ -5006,6 +5604,16 @@
       }
     },
     {
+      "id": "dottore",
+      "italian": "dottore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "dottori",
+      "english": "doctor",
+      "notes": ""
+    },
+    {
       "id": "dove",
       "italian": "dove",
       "pos": "adverb",
@@ -5130,6 +5738,16 @@
       "notes": ""
     },
     {
+      "id": "emozione",
+      "italian": "emozione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "emozioni",
+      "english": "emotion",
+      "notes": ""
+    },
+    {
       "id": "entrare",
       "italian": "entrare",
       "pos": "verb",
@@ -5212,6 +5830,16 @@
           }
         }
       }
+    },
+    {
+      "id": "esempio",
+      "italian": "esempio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "esempi",
+      "english": "example",
+      "notes": ""
     },
     {
       "id": "essere",
@@ -5556,6 +6184,26 @@
       "notes": ""
     },
     {
+      "id": "felice",
+      "italian": "felice",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "felici",
+      "english": "happy",
+      "notes": ""
+    },
+    {
+      "id": "felicità",
+      "italian": "felicità",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "felicità",
+      "english": "happiness",
+      "notes": "Invariable"
+    },
+    {
       "id": "fenicottero",
       "italian": "fenicottero",
       "pos": "noun",
@@ -5660,6 +6308,26 @@
       "notes": "Informal"
     },
     {
+      "id": "figlia",
+      "italian": "figlia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "figlie",
+      "english": "daughter",
+      "notes": ""
+    },
+    {
+      "id": "figlio",
+      "italian": "figlio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "figli",
+      "english": "son",
+      "notes": ""
+    },
+    {
       "id": "figo",
       "italian": "figo",
       "pos": "adjective",
@@ -5677,6 +6345,36 @@
       "gender": null,
       "plural": null,
       "english": "no worries / don't mention it",
+      "notes": ""
+    },
+    {
+      "id": "film",
+      "italian": "film",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "film",
+      "english": "film / movie",
+      "notes": "Invariable"
+    },
+    {
+      "id": "fine",
+      "italian": "fine",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "fini",
+      "english": "end / purpose",
+      "notes": ""
+    },
+    {
+      "id": "finestra",
+      "italian": "finestra",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "finestre",
+      "english": "window",
       "notes": ""
     },
     {
@@ -5764,6 +6462,26 @@
       }
     },
     {
+      "id": "fiore",
+      "italian": "fiore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fiori",
+      "english": "flower",
+      "notes": ""
+    },
+    {
+      "id": "fiume",
+      "italian": "fiume",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fiumi",
+      "english": "river",
+      "notes": ""
+    },
+    {
       "id": "foca",
       "italian": "foca",
       "pos": "noun",
@@ -5784,6 +6502,16 @@
       "notes": ""
     },
     {
+      "id": "forbici",
+      "italian": "forbici",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": "forbici",
+      "english": "scissors",
+      "notes": "Plural only"
+    },
+    {
       "id": "forchetta",
       "italian": "forchetta",
       "pos": "noun",
@@ -5801,6 +6529,16 @@
       "gender": "f",
       "plural": "formice",
       "english": "ant",
+      "notes": ""
+    },
+    {
+      "id": "fornello",
+      "italian": "fornello",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fornelli",
+      "english": "stove / burner",
       "notes": ""
     },
     {
@@ -5824,6 +6562,16 @@
       "notes": ""
     },
     {
+      "id": "forte",
+      "italian": "forte",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "forti",
+      "english": "strong",
+      "notes": ""
+    },
+    {
       "id": "fortezza",
       "italian": "fortezza",
       "pos": "noun",
@@ -5831,6 +6579,16 @@
       "gender": "f",
       "plural": "fortezze",
       "english": "the fortress",
+      "notes": ""
+    },
+    {
+      "id": "fotografia",
+      "italian": "fotografia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "fotografie",
+      "english": "photograph",
       "notes": ""
     },
     {
@@ -5874,6 +6632,36 @@
       "notes": ""
     },
     {
+      "id": "frusta",
+      "italian": "frusta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "fruste",
+      "english": "whisk",
+      "notes": ""
+    },
+    {
+      "id": "frutta",
+      "italian": "frutta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "frutta",
+      "english": "fruit",
+      "notes": "Usually singular"
+    },
+    {
+      "id": "fulmine",
+      "italian": "fulmine",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fulmini",
+      "english": "lightning bolt",
+      "notes": ""
+    },
+    {
       "id": "fungo",
       "italian": "fungo",
       "pos": "noun",
@@ -5881,6 +6669,16 @@
       "gender": "m",
       "plural": "fungi",
       "english": "mushroom",
+      "notes": ""
+    },
+    {
+      "id": "fuoco",
+      "italian": "fuoco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fuochi",
+      "english": "fire",
       "notes": ""
     },
     {
@@ -5944,6 +6742,16 @@
       "notes": "Invariable"
     },
     {
+      "id": "gelosia",
+      "italian": "gelosia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "gelosie",
+      "english": "jealousy",
+      "notes": ""
+    },
+    {
       "id": "gennaio",
       "italian": "gennaio",
       "pos": "noun",
@@ -5961,6 +6769,16 @@
       "gender": null,
       "plural": null,
       "english": "already",
+      "notes": ""
+    },
+    {
+      "id": "giacca",
+      "italian": "giacca",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "giacche",
+      "english": "jacket",
       "notes": ""
     },
     {
@@ -6078,6 +6896,26 @@
       }
     },
     {
+      "id": "giornale",
+      "italian": "giornale",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "giornali",
+      "english": "newspaper",
+      "notes": ""
+    },
+    {
+      "id": "giorno",
+      "italian": "giorno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "giorni",
+      "english": "day",
+      "notes": ""
+    },
+    {
       "id": "giovedì",
       "italian": "giovedì",
       "pos": "noun",
@@ -6106,6 +6944,16 @@
       "plural": null,
       "english": "june",
       "notes": "No plural in normal use"
+    },
+    {
+      "id": "giusto",
+      "italian": "giusto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "giusti",
+      "english": "correct / right",
+      "notes": ""
     },
     {
       "id": "gli",
@@ -6166,6 +7014,16 @@
       "plural": "grandi",
       "english": "big / large / great",
       "notes": "Two-ending adjective: same form masculine and feminine; plural -i"
+    },
+    {
+      "id": "grandine",
+      "italian": "grandine",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "grandine",
+      "english": "hail",
+      "notes": "Invariable"
     },
     {
       "id": "grazie",
@@ -6366,6 +7224,16 @@
       }
     },
     {
+      "id": "guerra",
+      "italian": "guerra",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "guerre",
+      "english": "war",
+      "notes": ""
+    },
+    {
       "id": "gufo",
       "italian": "gufo",
       "pos": "noun",
@@ -6460,6 +7328,16 @@
       }
     },
     {
+      "id": "idea",
+      "italian": "idea",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "idee",
+      "english": "idea",
+      "notes": ""
+    },
+    {
       "id": "ieri",
       "italian": "ieri",
       "pos": "adverb",
@@ -6478,6 +7356,16 @@
       "plural": null,
       "english": "the (masc. sing.)",
       "notes": "Definite article"
+    },
+    {
+      "id": "imbarazzo",
+      "italian": "imbarazzo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "imbarazzi",
+      "english": "embarrassment",
+      "notes": ""
     },
     {
       "id": "immaginare",
@@ -6762,6 +7650,16 @@
       "notes": ""
     },
     {
+      "id": "inizio",
+      "italian": "inizio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "inizi",
+      "english": "beginning",
+      "notes": ""
+    },
+    {
       "id": "insalata",
       "italian": "insalata",
       "pos": "noun",
@@ -6980,6 +7878,16 @@
       "notes": ""
     },
     {
+      "id": "isola",
+      "italian": "isola",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "isole",
+      "english": "island",
+      "notes": ""
+    },
+    {
       "id": "koala",
       "italian": "koala",
       "pos": "noun",
@@ -7008,6 +7916,16 @@
       "plural": "labbra",
       "english": "lip",
       "notes": "Plural is usually feminine \"le labbra\"; masculine \"i labbra\" also occurs"
+    },
+    {
+      "id": "lago",
+      "italian": "lago",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "laghi",
+      "english": "lake",
+      "notes": "Irregular plural"
     },
     {
       "id": "lampada",
@@ -7302,6 +8220,16 @@
       }
     },
     {
+      "id": "lavoro",
+      "italian": "lavoro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "lavori",
+      "english": "work / job",
+      "notes": ""
+    },
+    {
       "id": "le",
       "italian": "le",
       "pos": "article",
@@ -7436,6 +8364,16 @@
       "notes": ""
     },
     {
+      "id": "lettera",
+      "italian": "lettera",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "lettere",
+      "english": "letter",
+      "notes": ""
+    },
+    {
       "id": "letto",
       "italian": "letto",
       "pos": "noun",
@@ -7443,6 +8381,16 @@
       "gender": "m",
       "plural": "letti",
       "english": "bed",
+      "notes": ""
+    },
+    {
+      "id": "lì",
+      "italian": "lì",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "there",
       "notes": ""
     },
     {
@@ -7456,6 +8404,26 @@
       "notes": ""
     },
     {
+      "id": "libero",
+      "italian": "libero",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "liberi",
+      "english": "free",
+      "notes": ""
+    },
+    {
+      "id": "libertà",
+      "italian": "libertà",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "libertà",
+      "english": "freedom",
+      "notes": "Invariable"
+    },
+    {
       "id": "libreria",
       "italian": "libreria",
       "pos": "noun",
@@ -7463,6 +8431,16 @@
       "gender": "f",
       "plural": "librerie",
       "english": "bookcase",
+      "notes": ""
+    },
+    {
+      "id": "libro",
+      "italian": "libro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "libri",
+      "english": "book",
       "notes": ""
     },
     {
@@ -7614,6 +8592,16 @@
       "plural": null,
       "english": "but",
       "notes": "Conjunction"
+    },
+    {
+      "id": "macchina",
+      "italian": "macchina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "macchine",
+      "english": "car",
+      "notes": ""
     },
     {
       "id": "magari",
@@ -7790,6 +8778,26 @@
       "notes": "Irregular: feminine in the singular (la mano) but masculine-style plural (le mani)"
     },
     {
+      "id": "mare",
+      "italian": "mare",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mari",
+      "english": "sea",
+      "notes": ""
+    },
+    {
+      "id": "marito",
+      "italian": "marito",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mariti",
+      "english": "husband",
+      "notes": ""
+    },
+    {
       "id": "marmellata",
       "italian": "marmellata",
       "pos": "noun",
@@ -7840,6 +8848,16 @@
       "notes": ""
     },
     {
+      "id": "mattina",
+      "italian": "mattina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mattine",
+      "english": "morning",
+      "notes": ""
+    },
+    {
       "id": "medusa",
       "italian": "medusa",
       "pos": "noun",
@@ -7847,6 +8865,16 @@
       "gender": "f",
       "plural": "meduse",
       "english": "jellyfish",
+      "notes": ""
+    },
+    {
+      "id": "mela",
+      "italian": "mela",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mele",
+      "english": "apple",
       "notes": ""
     },
     {
@@ -7880,6 +8908,16 @@
       "notes": ""
     },
     {
+      "id": "mente",
+      "italian": "mente",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "menti",
+      "english": "mind",
+      "notes": ""
+    },
+    {
       "id": "mento",
       "italian": "mento",
       "pos": "noun",
@@ -7887,6 +8925,26 @@
       "gender": "m",
       "plural": "menti",
       "english": "chin",
+      "notes": ""
+    },
+    {
+      "id": "mentre",
+      "italian": "mentre",
+      "pos": "conjunction",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "while",
+      "notes": "Conjunction"
+    },
+    {
+      "id": "mercato",
+      "italian": "mercato",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mercati",
+      "english": "market",
       "notes": ""
     },
     {
@@ -7927,6 +8985,16 @@
       "gender": "m",
       "plural": "mesi",
       "english": "the month",
+      "notes": ""
+    },
+    {
+      "id": "messaggio",
+      "italian": "messaggio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "messaggi",
+      "english": "message",
       "notes": ""
     },
     {
@@ -8148,6 +9216,16 @@
       "notes": "1,000,000,000th"
     },
     {
+      "id": "milione",
+      "italian": "milione",
+      "pos": "number",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "million",
+      "notes": "1,000,000"
+    },
+    {
       "id": "milionesimo",
       "italian": "milionesimo",
       "pos": "number",
@@ -8188,6 +9266,16 @@
       "notes": "Vulgar exclamation. Literally refers to male anatomy. Avoid in polite company"
     },
     {
+      "id": "minuto",
+      "italian": "minuto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "minuti",
+      "english": "minute",
+      "notes": ""
+    },
+    {
       "id": "mobile",
       "italian": "mobile",
       "pos": "noun",
@@ -8205,6 +9293,26 @@
       "gender": null,
       "plural": null,
       "english": "very / much / a lot",
+      "notes": ""
+    },
+    {
+      "id": "momento",
+      "italian": "momento",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "momenti",
+      "english": "moment",
+      "notes": ""
+    },
+    {
+      "id": "mondo",
+      "italian": "mondo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mondi",
+      "english": "world",
       "notes": ""
     },
     {
@@ -8300,6 +9408,16 @@
           }
         }
       }
+    },
+    {
+      "id": "morte",
+      "italian": "morte",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "morti",
+      "english": "death",
+      "notes": ""
     },
     {
       "id": "mosca",
@@ -8416,6 +9534,16 @@
       "notes": "Invariable — exists only in the plural"
     },
     {
+      "id": "muro",
+      "italian": "muro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "muri",
+      "english": "wall",
+      "notes": ""
+    },
+    {
       "id": "museo",
       "italian": "museo",
       "pos": "noun",
@@ -8424,6 +9552,16 @@
       "plural": "musei",
       "english": "the museum",
       "notes": ""
+    },
+    {
+      "id": "musica",
+      "italian": "musica",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "musica",
+      "english": "music",
+      "notes": "Usually singular"
     },
     {
       "id": "nascere",
@@ -8520,6 +9658,36 @@
       "notes": ""
     },
     {
+      "id": "nave",
+      "italian": "nave",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "navi",
+      "english": "ship",
+      "notes": ""
+    },
+    {
+      "id": "ne",
+      "italian": "ne",
+      "pos": "pronoun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "of it / of them / some",
+      "notes": "Pronominal adverb"
+    },
+    {
+      "id": "nebbia",
+      "italian": "nebbia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "nebbie",
+      "english": "fog",
+      "notes": ""
+    },
+    {
       "id": "nero",
       "italian": "nero",
       "pos": "adjective",
@@ -8528,6 +9696,36 @@
       "plural": "neri",
       "english": "black",
       "notes": ""
+    },
+    {
+      "id": "neve",
+      "italian": "neve",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "neve",
+      "english": "snow",
+      "notes": "Invariable"
+    },
+    {
+      "id": "niente",
+      "italian": "niente",
+      "pos": "pronoun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "nothing",
+      "notes": ""
+    },
+    {
+      "id": "nipote",
+      "italian": "nipote",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "m/f",
+      "plural": "nipoti",
+      "english": "nephew / niece / grandchild",
+      "notes": "Epicene: m/f"
     },
     {
       "id": "no",
@@ -8570,6 +9768,36 @@
       "notes": ""
     },
     {
+      "id": "noia",
+      "italian": "noia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "noie",
+      "english": "boredom",
+      "notes": ""
+    },
+    {
+      "id": "nome",
+      "italian": "nome",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "nomi",
+      "english": "name",
+      "notes": ""
+    },
+    {
+      "id": "nonno",
+      "italian": "nonno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "nonni",
+      "english": "grandfather",
+      "notes": ""
+    },
+    {
       "id": "nono",
       "italian": "nono",
       "pos": "number",
@@ -8578,6 +9806,16 @@
       "plural": null,
       "english": "ninth",
       "notes": "9th"
+    },
+    {
+      "id": "notte",
+      "italian": "notte",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "notti",
+      "english": "night",
+      "notes": ""
     },
     {
       "id": "novanta",
@@ -8627,6 +9865,16 @@
       "gender": "f",
       "plural": "nuce",
       "english": "nape of the neck",
+      "notes": ""
+    },
+    {
+      "id": "numero",
+      "italian": "numero",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "numeri",
+      "english": "number",
       "notes": ""
     },
     {
@@ -8724,6 +9972,16 @@
       "notes": ""
     },
     {
+      "id": "o",
+      "italian": "o",
+      "pos": "conjunction",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "or",
+      "notes": "Conjunction"
+    },
+    {
       "id": "oca",
       "italian": "oca",
       "pos": "noun",
@@ -8744,6 +10002,16 @@
       "notes": ""
     },
     {
+      "id": "oceano",
+      "italian": "oceano",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "oceani",
+      "english": "ocean",
+      "notes": ""
+    },
+    {
       "id": "oggi",
       "italian": "oggi",
       "pos": "adverb",
@@ -8751,6 +10019,16 @@
       "gender": null,
       "plural": null,
       "english": "today",
+      "notes": ""
+    },
+    {
+      "id": "olio",
+      "italian": "olio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "oli",
+      "english": "oil",
       "notes": ""
     },
     {
@@ -8858,6 +10136,16 @@
       "notes": ""
     },
     {
+      "id": "orgoglio",
+      "italian": "orgoglio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "orgogli",
+      "english": "pride",
+      "notes": ""
+    },
+    {
       "id": "oro",
       "italian": "oro",
       "pos": "noun",
@@ -8868,6 +10156,16 @@
       "notes": "Metallic"
     },
     {
+      "id": "orologio",
+      "italian": "orologio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "orologi",
+      "english": "clock / watch",
+      "notes": ""
+    },
+    {
       "id": "orso",
       "italian": "orso",
       "pos": "noun",
@@ -8875,6 +10173,16 @@
       "gender": "m",
       "plural": "orsi",
       "english": "bear",
+      "notes": ""
+    },
+    {
+      "id": "ospedale",
+      "italian": "ospedale",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "ospedali",
+      "english": "hospital",
       "notes": ""
     },
     {
@@ -8928,6 +10236,16 @@
       "notes": "No plural in normal use"
     },
     {
+      "id": "pace",
+      "italian": "pace",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "pace",
+      "english": "peace",
+      "notes": "Invariable"
+    },
+    {
       "id": "padella",
       "italian": "padella",
       "pos": "noun",
@@ -8935,6 +10253,16 @@
       "gender": "f",
       "plural": "padelle",
       "english": "frying pan",
+      "notes": ""
+    },
+    {
+      "id": "paese",
+      "italian": "paese",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "paesi",
+      "english": "town / country",
       "notes": ""
     },
     {
@@ -9062,6 +10390,16 @@
       "notes": "Masculine despite the -a ending"
     },
     {
+      "id": "pantaloni",
+      "italian": "pantaloni",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "pantaloni",
+      "english": "trousers",
+      "notes": "Plural only"
+    },
+    {
       "id": "pappagallo",
       "italian": "pappagallo",
       "pos": "noun",
@@ -9154,6 +10492,26 @@
           }
         }
       }
+    },
+    {
+      "id": "parola",
+      "italian": "parola",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "parole",
+      "english": "word",
+      "notes": ""
+    },
+    {
+      "id": "parte",
+      "italian": "parte",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "parti",
+      "english": "part",
+      "notes": ""
     },
     {
       "id": "partire",
@@ -9428,6 +10786,16 @@
       "notes": ""
     },
     {
+      "id": "paura",
+      "italian": "paura",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "paure",
+      "english": "fear",
+      "notes": ""
+    },
+    {
       "id": "pavone",
       "italian": "pavone",
       "pos": "noun",
@@ -9540,6 +10908,16 @@
       "plural": "pentole",
       "english": "pot",
       "notes": ""
+    },
+    {
+      "id": "pepe",
+      "italian": "pepe",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pepe",
+      "english": "pepper",
+      "notes": "Invariable"
     },
     {
       "id": "peperone",
@@ -9757,6 +11135,16 @@
       "gender": null,
       "plural": null,
       "english": "however / but",
+      "notes": ""
+    },
+    {
+      "id": "persona",
+      "italian": "persona",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "persone",
+      "english": "person",
       "notes": ""
     },
     {
@@ -10018,6 +11406,16 @@
       "notes": ""
     },
     {
+      "id": "pioggia",
+      "italian": "pioggia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "piogge",
+      "english": "rain",
+      "notes": ""
+    },
+    {
       "id": "più",
       "italian": "più",
       "pos": "adverb",
@@ -10095,6 +11493,16 @@
       "gender": "m",
       "plural": "ponti",
       "english": "the bridge",
+      "notes": ""
+    },
+    {
+      "id": "porta",
+      "italian": "porta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "porte",
+      "english": "door",
       "notes": ""
     },
     {
@@ -10192,6 +11600,16 @@
       "notes": ""
     },
     {
+      "id": "posto",
+      "italian": "posto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "posti",
+      "english": "place / seat",
+      "notes": ""
+    },
+    {
       "id": "potere",
       "italian": "potere",
       "pos": "verb",
@@ -10274,6 +11692,16 @@
           }
         }
       }
+    },
+    {
+      "id": "pranzo",
+      "italian": "pranzo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pranzi",
+      "english": "lunch",
+      "notes": ""
     },
     {
       "id": "preferire",
@@ -10538,6 +11966,16 @@
       }
     },
     {
+      "id": "preoccupato",
+      "italian": "preoccupato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "preoccupati",
+      "english": "worried",
+      "notes": ""
+    },
+    {
       "id": "preparare",
       "italian": "preparare",
       "pos": "verb",
@@ -10652,6 +12090,16 @@
       "notes": "1st"
     },
     {
+      "id": "problema",
+      "italian": "problema",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "problemi",
+      "english": "problem",
+      "notes": ""
+    },
+    {
       "id": "procione",
       "italian": "procione",
       "pos": "noun",
@@ -10660,6 +12108,90 @@
       "plural": "procioni",
       "english": "raccoon",
       "notes": ""
+    },
+    {
+      "id": "promettere",
+      "italian": "promettere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to promise",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "prometto",
+            "tu": "prometti",
+            "lui": "promette",
+            "noi": "promettiamo",
+            "voi": "promettete",
+            "loro": "promettono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho promesso",
+            "tu": "hai promesso",
+            "lui": "ha promesso",
+            "noi": "abbiamo promesso",
+            "voi": "avete promesso",
+            "loro": "hanno promesso"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "promettevo",
+            "tu": "promettevi",
+            "lui": "prometteva",
+            "noi": "promettevamo",
+            "voi": "promettevate",
+            "loro": "promettevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "prometterò",
+            "tu": "prometterai",
+            "lui": "prometterà",
+            "noi": "prometteremo",
+            "voi": "prometterete",
+            "loro": "prometteranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "prometterei",
+            "tu": "prometterei",
+            "lui": "prometterebbe",
+            "noi": "prometteremmo",
+            "voi": "promettereste",
+            "loro": "prometterebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto promettendo",
+            "tu": "stai promettendo",
+            "lui": "sta promettendo",
+            "noi": "stiamo promettendo",
+            "voi": "state promettendo",
+            "loro": "stanno promettendo"
+          }
+        }
+      }
     },
     {
       "id": "prosciutto",
@@ -10776,6 +12308,16 @@
       "notes": ""
     },
     {
+      "id": "qualcosa",
+      "italian": "qualcosa",
+      "pos": "pronoun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "something",
+      "notes": ""
+    },
+    {
       "id": "quale",
       "italian": "quale",
       "pos": "pronoun",
@@ -10834,6 +12376,16 @@
       "plural": null,
       "english": "fourth",
       "notes": "4th"
+    },
+    {
+      "id": "quasi",
+      "italian": "quasi",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "almost",
+      "notes": ""
     },
     {
       "id": "quattordicesimo",
@@ -10936,6 +12488,16 @@
       "notes": "5th"
     },
     {
+      "id": "rabbia",
+      "italian": "rabbia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "rabbia",
+      "english": "anger / rage",
+      "notes": "Usually singular"
+    },
+    {
       "id": "raccontare",
       "italian": "raccontare",
       "pos": "verb",
@@ -11020,6 +12582,16 @@
       }
     },
     {
+      "id": "radio",
+      "italian": "radio",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "radio",
+      "english": "radio",
+      "notes": "Invariable"
+    },
+    {
       "id": "raga",
       "italian": "raga",
       "pos": "noun",
@@ -11028,6 +12600,36 @@
       "plural": null,
       "english": "guys",
       "notes": "Clipping of 'ragazzi'; very common informal address · Informal clipping of \"ragazzi\"; used only in the plural"
+    },
+    {
+      "id": "ragazza",
+      "italian": "ragazza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "ragazze",
+      "english": "girl",
+      "notes": ""
+    },
+    {
+      "id": "ragazzo",
+      "italian": "ragazzo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "ragazzi",
+      "english": "boy",
+      "notes": ""
+    },
+    {
+      "id": "ragione",
+      "italian": "ragione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "ragioni",
+      "english": "reason",
+      "notes": ""
     },
     {
       "id": "ragno",
@@ -11322,6 +12924,90 @@
       }
     },
     {
+      "id": "rimanere",
+      "italian": "rimanere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to stay / to remain",
+      "notes": "Takes essere as auxiliary; 3rd pers. present often 'resta'",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "rimango",
+            "tu": "rimani",
+            "lui": "resta",
+            "noi": "rimaniamo",
+            "voi": "rimanete",
+            "loro": "restano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "sono rimasto/a",
+            "tu": "sei rimasto/a",
+            "lui": "è rimasto",
+            "noi": "siamo rimasti",
+            "voi": "siete rimasti",
+            "loro": "sono rimasti"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "rimanevo",
+            "tu": "rimanevi",
+            "lui": "rimaneva",
+            "noi": "rimanevamo",
+            "voi": "rimanevate",
+            "loro": "rimanevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "rimarrò",
+            "tu": "rimarrai",
+            "lui": "rimarrà",
+            "noi": "rimaremo",
+            "voi": "rimarete",
+            "loro": "rimarranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "rimarrei",
+            "tu": "rimarrei",
+            "lui": "rimarrebbe",
+            "noi": "rimaremmo",
+            "voi": "rimareste",
+            "loro": "rimarrebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto rimanendo",
+            "tu": "stai rimanendo",
+            "lui": "sta rimanendo",
+            "noi": "stiamo rimanendo",
+            "voi": "state rimanendo",
+            "loro": "stanno rimanendo"
+          }
+        }
+      }
+    },
+    {
       "id": "riposare",
       "italian": "riposare",
       "pos": "verb",
@@ -11574,6 +13260,26 @@
       }
     },
     {
+      "id": "risposta",
+      "italian": "risposta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "risposte",
+      "english": "answer",
+      "notes": ""
+    },
+    {
+      "id": "rivista",
+      "italian": "rivista",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "riviste",
+      "english": "magazine",
+      "notes": ""
+    },
+    {
       "id": "rompiscatole",
       "italian": "rompiscatole",
       "pos": "noun",
@@ -11641,6 +13347,16 @@
       "gender": "m",
       "plural": "sabati",
       "english": "saturday",
+      "notes": ""
+    },
+    {
+      "id": "sala",
+      "italian": "sala",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "sale",
+      "english": "living room / hall",
       "notes": ""
     },
     {
@@ -11768,6 +13484,16 @@
       "notes": ""
     },
     {
+      "id": "sangue",
+      "italian": "sangue",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "sangue",
+      "english": "blood",
+      "notes": "Invariable"
+    },
+    {
       "id": "sapere",
       "italian": "sapere",
       "pos": "verb",
@@ -11872,6 +13598,16 @@
       "notes": ""
     },
     {
+      "id": "scala",
+      "italian": "scala",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "scale",
+      "english": "stairs / scale",
+      "notes": ""
+    },
+    {
       "id": "scalinata",
       "italian": "scalinata",
       "pos": "noun",
@@ -11889,6 +13625,16 @@
       "gender": "m",
       "plural": "scarafaggi",
       "english": "cockroach",
+      "notes": ""
+    },
+    {
+      "id": "scarpa",
+      "italian": "scarpa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "scarpe",
+      "english": "shoe",
       "notes": ""
     },
     {
@@ -12004,6 +13750,16 @@
       "plural": "scoiattoli",
       "english": "squirrel",
       "notes": ""
+    },
+    {
+      "id": "scolapasta",
+      "italian": "scolapasta",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "scolapasta",
+      "english": "colander",
+      "notes": "Invariable"
     },
     {
       "id": "scoprire",
@@ -12184,6 +13940,16 @@
       }
     },
     {
+      "id": "scuola",
+      "italian": "scuola",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "scuole",
+      "english": "school",
+      "notes": ""
+    },
+    {
       "id": "se",
       "italian": "se",
       "pos": "conjunction",
@@ -12191,6 +13957,16 @@
       "gender": null,
       "plural": null,
       "english": "if",
+      "notes": ""
+    },
+    {
+      "id": "secco",
+      "italian": "secco",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "secchi",
+      "english": "dry",
       "notes": ""
     },
     {
@@ -12328,6 +14104,90 @@
       "notes": "16"
     },
     {
+      "id": "seguire",
+      "italian": "seguire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to follow",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "seguo",
+            "tu": "segui",
+            "lui": "segue",
+            "noi": "seguiamo",
+            "voi": "seguite",
+            "loro": "seguono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho seguito",
+            "tu": "hai seguito",
+            "lui": "ha seguito",
+            "noi": "abbiamo seguito",
+            "voi": "avete seguito",
+            "loro": "hanno seguito"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "seguivo",
+            "tu": "seguivi",
+            "lui": "seguiva",
+            "noi": "seguivamo",
+            "voi": "seguivate",
+            "loro": "seguivano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "seguirò",
+            "tu": "seguirai",
+            "lui": "seguirà",
+            "noi": "seguiremo",
+            "voi": "seguirete",
+            "loro": "seguiranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "seguirei",
+            "tu": "seguirei",
+            "lui": "seguirebbe",
+            "noi": "seguiremmo",
+            "voi": "seguireste",
+            "loro": "seguirebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto seguendo",
+            "tu": "stai seguendo",
+            "lui": "sta seguendo",
+            "noi": "stiamo seguendo",
+            "voi": "state seguendo",
+            "loro": "stanno seguendo"
+          }
+        }
+      }
+    },
+    {
       "id": "sei",
       "italian": "sei",
       "pos": "number",
@@ -12336,6 +14196,90 @@
       "plural": null,
       "english": "six",
       "notes": "6"
+    },
+    {
+      "id": "sembrare",
+      "italian": "sembrare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to seem",
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "sembro",
+            "tu": "sembri",
+            "lui": "sembra",
+            "noi": "sembriamo",
+            "voi": "sembrate",
+            "loro": "sembrano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho sembrato",
+            "tu": "hai sembrato",
+            "lui": "ha sembrato",
+            "noi": "abbiamo sembrato",
+            "voi": "avete sembrato",
+            "loro": "hanno sembrato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "sembravo",
+            "tu": "sembravi",
+            "lui": "sembrava",
+            "noi": "sembravamo",
+            "voi": "sembravate",
+            "loro": "sembravano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "sembrerò",
+            "tu": "sembrerai",
+            "lui": "sembrerà",
+            "noi": "sembreremo",
+            "voi": "sembrerete",
+            "loro": "sembreranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "sembrerei",
+            "tu": "sembrerei",
+            "lui": "sembrerebbe",
+            "noi": "sembreremmo",
+            "voi": "sembrereste",
+            "loro": "sembrerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto sembrando",
+            "tu": "stai sembrando",
+            "lui": "sta sembrando",
+            "noi": "stiamo sembrando",
+            "voi": "state sembrando",
+            "loro": "stanno sembrando"
+          }
+        }
+      }
     },
     {
       "id": "semestre",
@@ -12355,6 +14299,16 @@
       "gender": null,
       "plural": null,
       "english": "always",
+      "notes": ""
+    },
+    {
+      "id": "sentimento",
+      "italian": "sentimento",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "sentimenti",
+      "english": "feeling / sentiment",
       "notes": ""
     },
     {
@@ -12536,6 +14490,16 @@
       "notes": ""
     },
     {
+      "id": "sera",
+      "italian": "sera",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "sere",
+      "english": "evening",
+      "notes": ""
+    },
+    {
       "id": "serpente",
       "italian": "serpente",
       "pos": "noun",
@@ -12614,6 +14578,16 @@
       "plural": null,
       "english": "september",
       "notes": "No plural in normal use"
+    },
+    {
+      "id": "settimana",
+      "italian": "settimana",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "settimane",
+      "english": "week",
+      "notes": ""
     },
     {
       "id": "settimo",
@@ -12750,6 +14724,36 @@
       }
     },
     {
+      "id": "soldi",
+      "italian": "soldi",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "soldi",
+      "english": "money",
+      "notes": "Plural only"
+    },
+    {
+      "id": "sole",
+      "italian": "sole",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "soli",
+      "english": "sun",
+      "notes": "Plural rare"
+    },
+    {
+      "id": "solo",
+      "italian": "solo",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "only / alone",
+      "notes": ""
+    },
+    {
       "id": "sopracciglio",
       "italian": "sopracciglio",
       "pos": "noun",
@@ -12757,6 +14761,16 @@
       "gender": "m",
       "plural": "sopraccigli",
       "english": "eyebrow",
+      "notes": ""
+    },
+    {
+      "id": "sorpreso",
+      "italian": "sorpreso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "sorpresi",
+      "english": "surprised",
       "notes": ""
     },
     {
@@ -12851,6 +14865,16 @@
       "gender": "f",
       "plural": "spalle",
       "english": "shoulder",
+      "notes": ""
+    },
+    {
+      "id": "spaventato",
+      "italian": "spaventato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "spaventati",
+      "english": "scared / frightened",
       "notes": ""
     },
     {
@@ -13123,6 +15147,16 @@
       "gender": null,
       "plural": null,
       "english": "often",
+      "notes": ""
+    },
+    {
+      "id": "spiaggia",
+      "italian": "spiaggia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "spiagge",
+      "english": "beach",
       "notes": ""
     },
     {
@@ -13596,6 +15630,16 @@
       "notes": ""
     },
     {
+      "id": "stazione",
+      "italian": "stazione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "stazioni",
+      "english": "station",
+      "notes": ""
+    },
+    {
       "id": "stirare",
       "italian": "stirare",
       "pos": "verb",
@@ -13687,6 +15731,16 @@
       "gender": "m",
       "plural": "stomaci",
       "english": "stomach",
+      "notes": ""
+    },
+    {
+      "id": "storia",
+      "italian": "storia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "storie",
+      "english": "story / history",
       "notes": ""
     },
     {
@@ -13822,6 +15876,90 @@
       "plural": null,
       "english": "on / about",
       "notes": "Preposition"
+    },
+    {
+      "id": "succedere",
+      "italian": "succedere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to happen / to occur",
+      "notes": "Takes essere as auxiliary",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "succedo",
+            "tu": "succedi",
+            "lui": "succede",
+            "noi": "succediamo",
+            "voi": "succedete",
+            "loro": "succedono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "sono successo/a",
+            "tu": "sei successo/a",
+            "lui": "è successo",
+            "noi": "siamo successi",
+            "voi": "siete successi",
+            "loro": "sono successi"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "succedevo",
+            "tu": "succedevi",
+            "lui": "succedeva",
+            "noi": "succedevamo",
+            "voi": "succedevate",
+            "loro": "succedevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "succederò",
+            "tu": "succederai",
+            "lui": "succederà",
+            "noi": "succederemo",
+            "voi": "succederete",
+            "loro": "succederanno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "succederei",
+            "tu": "succederei",
+            "lui": "succederebbe",
+            "noi": "succederemmo",
+            "voi": "succedereste",
+            "loro": "succederebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto succedendo",
+            "tu": "stai succedendo",
+            "lui": "sta succedendo",
+            "noi": "stiamo succedendo",
+            "voi": "state succedendo",
+            "loro": "stanno succedendo"
+          }
+        }
+      }
     },
     {
       "id": "suonare",
@@ -14082,6 +16220,16 @@
       "notes": ""
     },
     {
+      "id": "tazza",
+      "italian": "tazza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "tazze",
+      "english": "cup",
+      "notes": ""
+    },
+    {
       "id": "teatro",
       "italian": "teatro",
       "pos": "noun",
@@ -14089,6 +16237,36 @@
       "gender": "m",
       "plural": "teatri",
       "english": "the theatre",
+      "notes": ""
+    },
+    {
+      "id": "telefono",
+      "italian": "telefono",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "telefoni",
+      "english": "telephone",
+      "notes": ""
+    },
+    {
+      "id": "televisione",
+      "italian": "televisione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "televisoni",
+      "english": "television",
+      "notes": ""
+    },
+    {
+      "id": "tempesta",
+      "italian": "tempesta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "tempeste",
+      "english": "storm / tempest",
       "notes": ""
     },
     {
@@ -14100,6 +16278,16 @@
       "plural": "templi",
       "english": "the temple",
       "notes": "Irregular plural: tempio → templi"
+    },
+    {
+      "id": "tempo",
+      "italian": "tempo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tempi",
+      "english": "time",
+      "notes": ""
     },
     {
       "id": "tenere",
@@ -14206,6 +16394,16 @@
       "notes": ""
     },
     {
+      "id": "tetto",
+      "italian": "tetto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tetti",
+      "english": "roof",
+      "notes": ""
+    },
+    {
       "id": "tigre",
       "italian": "tigre",
       "pos": "noun",
@@ -14213,6 +16411,16 @@
       "gender": "f",
       "plural": "tigri",
       "english": "tiger",
+      "notes": ""
+    },
+    {
+      "id": "tipo",
+      "italian": "tipo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tipi",
+      "english": "type / kind",
       "notes": ""
     },
     {
@@ -14424,6 +16632,16 @@
       "notes": "Invariable"
     },
     {
+      "id": "tra",
+      "italian": "tra",
+      "pos": "preposition",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "between / among",
+      "notes": "Preposition"
+    },
+    {
       "id": "tradurre",
       "italian": "tradurre",
       "pos": "verb",
@@ -14508,6 +16726,16 @@
       }
     },
     {
+      "id": "tramonto",
+      "italian": "tramonto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tramonti",
+      "english": "sunset",
+      "notes": ""
+    },
+    {
       "id": "tre",
       "italian": "tre",
       "pos": "number",
@@ -14538,6 +16766,16 @@
       "notes": "13"
     },
     {
+      "id": "treno",
+      "italian": "treno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "treni",
+      "english": "train",
+      "notes": ""
+    },
+    {
       "id": "trenta",
       "italian": "trenta",
       "pos": "number",
@@ -14566,6 +16804,26 @@
       "plural": "trimestri",
       "english": "the quarter (three months)",
       "notes": ""
+    },
+    {
+      "id": "triste",
+      "italian": "triste",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "tristi",
+      "english": "sad",
+      "notes": "Invariable"
+    },
+    {
+      "id": "tristezza",
+      "italian": "tristezza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "tristezza",
+      "english": "sadness",
+      "notes": "Usually singular"
     },
     {
       "id": "troppo",
@@ -14672,6 +16930,16 @@
       "notes": ""
     },
     {
+      "id": "tuono",
+      "italian": "tuono",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tuoni",
+      "english": "thunder",
+      "notes": ""
+    },
+    {
       "id": "turchese",
       "italian": "turchese",
       "pos": "adjective",
@@ -14682,6 +16950,16 @@
       "notes": "Invariable for gender; plural -i"
     },
     {
+      "id": "tutto",
+      "italian": "tutto",
+      "pos": "pronoun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "all / everything",
+      "notes": ""
+    },
+    {
       "id": "uccello",
       "italian": "uccello",
       "pos": "noun",
@@ -14689,6 +16967,26 @@
       "gender": "m",
       "plural": "uccelli",
       "english": "bird",
+      "notes": ""
+    },
+    {
+      "id": "uguale",
+      "italian": "uguale",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "uguali",
+      "english": "equal / the same",
+      "notes": "Invariable"
+    },
+    {
+      "id": "umido",
+      "italian": "umido",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "umidi",
+      "english": "humid / damp",
       "notes": ""
     },
     {
@@ -14750,6 +17048,26 @@
       "plural": null,
       "english": "one",
       "notes": "1"
+    },
+    {
+      "id": "uomo",
+      "italian": "uomo",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "uomini",
+      "english": "man",
+      "notes": ""
+    },
+    {
+      "id": "uovo",
+      "italian": "uovo",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "uova",
+      "english": "egg",
+      "notes": ""
     },
     {
       "id": "uscire",
@@ -14856,6 +17174,16 @@
       "notes": ""
     },
     {
+      "id": "vacanza",
+      "italian": "vacanza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "vacanze",
+      "english": "holiday",
+      "notes": ""
+    },
+    {
       "id": "vaffanculo",
       "italian": "vaffanculo",
       "pos": "interjection",
@@ -14864,6 +17192,26 @@
       "plural": null,
       "english": "fuck off",
       "notes": "STRONG swear word. Very offensive dismissal; also used as an intense exclamation of frustration. Avoid in polite company"
+    },
+    {
+      "id": "valigia",
+      "italian": "valigia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "valigie",
+      "english": "suitcase",
+      "notes": ""
+    },
+    {
+      "id": "vaso",
+      "italian": "vaso",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vasi",
+      "english": "vase",
+      "notes": ""
     },
     {
       "id": "vecchio",
@@ -15168,6 +17516,16 @@
       "notes": "20"
     },
     {
+      "id": "vento",
+      "italian": "vento",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "venti",
+      "english": "wind",
+      "notes": ""
+    },
+    {
       "id": "verde",
       "italian": "verde",
       "pos": "adjective",
@@ -15178,6 +17536,16 @@
       "notes": "The primary colour · Invariable for gender; plural -i"
     },
     {
+      "id": "verdura",
+      "italian": "verdura",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "verdure",
+      "english": "vegetables",
+      "notes": ""
+    },
+    {
       "id": "vero",
       "italian": "vero",
       "pos": "adjective",
@@ -15186,6 +17554,16 @@
       "plural": "veri",
       "english": "true",
       "notes": ""
+    },
+    {
+      "id": "verso",
+      "italian": "verso",
+      "pos": "preposition",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "towards",
+      "notes": "Preposition"
     },
     {
       "id": "vestirsi",
@@ -15272,6 +17650,16 @@
       }
     },
     {
+      "id": "vi",
+      "italian": "vi",
+      "pos": "pronoun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "to you (plural)",
+      "notes": "Pronominal adverb"
+    },
+    {
       "id": "viaggiare",
       "italian": "viaggiare",
       "pos": "verb",
@@ -15356,6 +17744,16 @@
       }
     },
     {
+      "id": "vicino",
+      "italian": "vicino",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": "vicini",
+      "english": "near / close",
+      "notes": ""
+    },
+    {
       "id": "vicolo",
       "italian": "vicolo",
       "pos": "noun",
@@ -15363,6 +17761,26 @@
       "gender": "m",
       "plural": "vicoli",
       "english": "the narrow alleys",
+      "notes": ""
+    },
+    {
+      "id": "villa",
+      "italian": "villa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "ville",
+      "english": "villa",
+      "notes": ""
+    },
+    {
+      "id": "villaggio",
+      "italian": "villaggio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "villaggi",
+      "english": "village",
       "notes": ""
     },
     {
@@ -15544,6 +17962,16 @@
       }
     },
     {
+      "id": "vita",
+      "italian": "vita",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "vite",
+      "english": "life",
+      "notes": ""
+    },
+    {
       "id": "vitello",
       "italian": "vitello",
       "pos": "noun",
@@ -15636,6 +18064,16 @@
           }
         }
       }
+    },
+    {
+      "id": "voce",
+      "italian": "voce",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "voci",
+      "english": "voice",
+      "notes": ""
     },
     {
       "id": "voi",
@@ -15826,6 +18264,26 @@
       "notes": ""
     },
     {
+      "id": "volta",
+      "italian": "volta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "volte",
+      "english": "time / occasion",
+      "notes": "As in: una volta = once"
+    },
+    {
+      "id": "volto",
+      "italian": "volto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "volti",
+      "english": "face",
+      "notes": ""
+    },
+    {
       "id": "vuoto",
       "italian": "vuoto",
       "pos": "adjective",
@@ -15863,6 +18321,26 @@
       "gender": "f",
       "plural": "zebre",
       "english": "zebra",
+      "notes": ""
+    },
+    {
+      "id": "zia",
+      "italian": "zia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "zie",
+      "english": "aunt",
+      "notes": ""
+    },
+    {
+      "id": "zio",
+      "italian": "zio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "zii",
+      "english": "uncle",
       "notes": ""
     },
     {
