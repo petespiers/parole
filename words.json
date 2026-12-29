@@ -9500,6 +9500,26 @@
       "notes": ""
     },
     {
+      "id": "j",
+      "italian": "j",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "jay",
+      "notes": "Not part of the traditional Italian alphabet — appears only in loanwords (jazz, jet). Pronounced like English 'j' (same sound as Italian 'g' before e/i, as in 'gelato'). May be called 'i lunga' when spelling out."
+    },
+    {
+      "id": "k",
+      "italian": "k",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "kay",
+      "notes": "Not part of the traditional Italian alphabet — appears in loanwords (karate, kaos) and brand names. Pronounced like English 'k' (same sound as Italian 'c' before a/o/u, as in 'casa')."
+    },
+    {
       "id": "koala",
       "italian": "koala",
       "pos": "noun",
@@ -21622,6 +21642,36 @@
       "plural": "vuoti",
       "english": "empty",
       "notes": ""
+    },
+    {
+      "id": "w",
+      "italian": "w",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "double-u",
+      "notes": "Not part of the traditional Italian alphabet — appears in loanwords (web, wifi). Italians call it 'doppia vu' (double-v). The English 'w' sound does not exist in Italian, so loanwords are usually pronounced with a 'v' or 'u' sound (e.g. 'web' as 'veb')."
+    },
+    {
+      "id": "x",
+      "italian": "x",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "eks",
+      "notes": "Not part of the traditional Italian alphabet — rare, found in a few loanwords (xilofono) and brand names. Pronounced like English 'x': /ks/ (as in 'box')."
+    },
+    {
+      "id": "y",
+      "italian": "y",
+      "pos": "letter",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "english": "wai",
+      "notes": "Not part of the traditional Italian alphabet — appears in loanwords (yoga, yogurt, baby). Word-initially it sounds like English 'y' in 'yes' (same glide as Italian 'i' before a vowel, as in 'ieri'); word-finally it sounds like 'ee' (as in 'baby')."
     },
     {
       "id": "yogurt",
